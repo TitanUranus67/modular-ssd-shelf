@@ -1,0 +1,24 @@
+Board,Positive net,Negative net,Positive planar copper mm,Negative planar copper mm,Absolute difference mm,Positive vias,Negative vias,Transitions along each leg
+Blade,PCIe_CLK_P,PCIe_CLK_N,17.839108,17.839108,0.0,2,2,B.Cu–F.Cu ×2
+Blade,PCIe_RX_P,PCIe_RX_N,26.439108,26.439108,0.0,2,2,B.Cu–In3.Cu ×1 / F.Cu–In3.Cu ×1
+Blade,PCIe_TX_P,PCIe_TX_N,26.539108,26.539108,0.0,2,2,F.Cu–In2.Cu ×2
+Carrier,PCIe_CLK_P,PCIe_CLK_N,56.714636,56.714635,0.0,2,2,B.Cu–In4.Cu ×1 / F.Cu–In4.Cu ×1
+Carrier,PCIe_CLK_P_1,PCIe_CLK_N_1,67.124324,67.124324,0.0,2,2,F.Cu–In5.Cu ×2
+Carrier,PCIe_CLK_P_2,PCIe_CLK_N_2,29.069038,29.069036,1e-06,2,2,B.Cu–F.Cu–In4.Cu ×1 / F.Cu–In4.Cu ×1
+Carrier,PCIe_CLK_P_3,PCIe_CLK_N_3,84.65741,84.657409,1e-06,2,2,F.Cu–In5.Cu ×2
+Carrier,PCIe_CLK_P_4,PCIe_CLK_N_4,66.957239,66.957239,0.0,2,2,B.Cu–F.Cu–In5.Cu ×1 / F.Cu–In5.Cu ×1
+Carrier,PCIe_RX_P,PCIe_RX_N,78.328896,78.328896,1e-06,3,3,B.Cu–F.Cu ×1 / B.Cu–F.Cu–In5.Cu ×1 / B.Cu–In5.Cu ×1
+Carrier,PCIe_RX_P_1,PCIe_RX_N_1,57.148572,57.148573,1e-06,2,2,F.Cu–In5.Cu ×2
+Carrier,PCIe_RX_P_2,PCIe_RX_N_2,62.177314,62.177314,1e-06,3,3,B.Cu–F.Cu ×1 / F.Cu–In5.Cu ×2
+Carrier,PCIe_RX_P_3,PCIe_RX_N_3,69.028177,69.028176,1e-06,2,2,B.Cu–F.Cu–In5.Cu ×1 / F.Cu–In5.Cu ×1
+Carrier,PCIe_RX_P_4,PCIe_RX_N_4,77.822889,77.822892,3e-06,2,2,F.Cu–In5.Cu ×2
+Carrier,PCIe_TX_P,PCIe_TX_N,56.795838,56.795838,0.0,2,2,F.Cu–In5.Cu ×2
+Carrier,PCIe_TX_P_1,PCIe_TX_N_1,45.880399,45.88942,0.009021,2,2,B.Cu–F.Cu–In5.Cu ×1 / F.Cu–In5.Cu ×1
+Carrier,PCIe_TX_P_2,PCIe_TX_N_2,40.953777,40.953778,1e-06,3,3,B.Cu–F.Cu ×1 / B.Cu–In4.Cu ×1 / F.Cu–In4.Cu ×1
+Carrier,PCIe_TX_P_3,PCIe_TX_N_3,59.265071,59.265069,2e-06,2,2,B.Cu–F.Cu–In5.Cu ×1 / F.Cu–In5.Cu ×1
+Carrier,PCIe_TX_P_4,PCIe_TX_N_4,51.731982,51.731982,0.0,2,2,B.Cu–F.Cu–In5.Cu ×1 / F.Cu–In5.Cu ×1
+Carrier,U12-TXP_1,U12-TXN_1,8.393347,8.393347,0.0,0,0,
+Carrier,U12-TXP_2,U12-TXN_2,7.967662,7.967662,0.0,0,0,
+Carrier,U12-TXP_3,U12-TXN_3,9.070454,9.070454,0.0,0,0,
+Carrier,U12-TXP_4,U12-TXN_4,6.623398,6.623398,0.0,0,0,
+Carrier,U12-TXP_IN,U12-TXN_IN,6.35624,6.35624,0.0,0,0,

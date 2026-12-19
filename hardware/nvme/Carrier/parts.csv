@@ -1,0 +1,107 @@
+Reference,Value,Footprint,Circuit
+J20,PCIe Gen2 x1 upstream,Connector_PCBEdge:BUS_PCIexpress_x1,Host
+J2,HSEC8-113-01-L-DV-A-WT,Connector_Samtec_HSEC8:Samtec_HSEC8-113-01-X-DV-A-WT_2x13_P0.8mm_Pol06_Socket_WeldTabs,Drive ports
+J3,HSEC8-113-01-L-DV-A-WT,Connector_Samtec_HSEC8:Samtec_HSEC8-113-01-X-DV-A-WT_2x13_P0.8mm_Pol06_Socket_WeldTabs,Drive ports
+J4,HSEC8-113-01-L-DV-A-WT,Connector_Samtec_HSEC8:Samtec_HSEC8-113-01-X-DV-A-WT_2x13_P0.8mm_Pol06_Socket_WeldTabs,Drive ports
+J5,HSEC8-113-01-L-DV-A-WT,Connector_Samtec_HSEC8:Samtec_HSEC8-113-01-X-DV-A-WT_2x13_P0.8mm_Pol06_Socket_WeldTabs,Drive ports
+U12,ASM1184,Package_DFN_QFN:QFN-64-1EP_9x9mm_P0.5mm_EP5.2x5.2mm,Switch and terminations
+C22,100nF,Capacitor_SMD:C_0402_1005Metric,Switch and terminations
+C23,100nF,Capacitor_SMD:C_0402_1005Metric,Switch and terminations
+C24,100nF,Capacitor_SMD:C_0402_1005Metric,Switch and terminations
+C25,100nF,Capacitor_SMD:C_0402_1005Metric,Switch and terminations
+C26,100nF,Capacitor_SMD:C_0402_1005Metric,Switch and terminations
+C27,100nF,Capacitor_SMD:C_0402_1005Metric,Switch and terminations
+C28,100nF,Capacitor_SMD:C_0402_1005Metric,Switch and terminations
+C29,100nF,Capacitor_SMD:C_0402_1005Metric,Switch and terminations
+C30,100nF,Capacitor_SMD:C_0402_1005Metric,Switch and terminations
+C31,100nF,Capacitor_SMD:C_0402_1005Metric,Switch and terminations
+C32,100nF,Capacitor_SMD:C_0402_1005Metric,Switch and terminations
+C33,100nF,Capacitor_SMD:C_0402_1005Metric,Switch and terminations
+C34,100nF,Capacitor_SMD:C_0402_1005Metric,Switch and terminations
+C35,100nF,Capacitor_SMD:C_0402_1005Metric,Switch and terminations
+C36,100nF,Capacitor_SMD:C_0402_1005Metric,Switch and terminations
+C37,100nF,Capacitor_SMD:C_0402_1005Metric,Switch and terminations
+C38,100nF,Capacitor_SMD:C_0402_1005Metric,Switch and terminations
+C39,100nF,Capacitor_SMD:C_0402_1005Metric,Switch and terminations
+C48,100nF,Capacitor_SMD:C_0402_1005Metric,Switch and terminations
+C49,100nF,Capacitor_SMD:C_0402_1005Metric,Switch and terminations
+C52,100nF,Capacitor_SMD:C_0402_1005Metric,Switch and terminations
+C53,100nF,Capacitor_SMD:C_0402_1005Metric,Switch and terminations
+C54,100nF,Capacitor_SMD:C_0402_1005Metric,Switch and terminations
+C55,100nF,Capacitor_SMD:C_0402_1005Metric,Switch and terminations
+C56,100nF,Capacitor_SMD:C_0402_1005Metric,Switch and terminations
+C57,100nF,Capacitor_SMD:C_0402_1005Metric,Switch and terminations
+C58,100nF,Capacitor_SMD:C_0402_1005Metric,Switch and terminations
+C59,100nF,Capacitor_SMD:C_0402_1005Metric,Switch and terminations
+R22,1K,Resistor_SMD:R_0402_1005Metric,Switch and terminations
+R23,1K,Resistor_SMD:R_0402_1005Metric,Switch and terminations
+R24,10K,Resistor_SMD:R_0402_1005Metric,Switch and terminations
+R25,1K,Resistor_SMD:R_0402_1005Metric,Switch and terminations
+R26,10K,Resistor_SMD:R_0402_1005Metric,Switch and terminations
+R27,1K,Resistor_SMD:R_0402_1005Metric,Switch and terminations
+R28,10K,Resistor_SMD:R_0402_1005Metric,Switch and terminations
+R29,10K,Resistor_SMD:R_0402_1005Metric,Switch and terminations
+R30,12.1K,Resistor_SMD:R_0402_1005Metric,Switch and terminations
+R33,10K,Resistor_SMD:R_0402_1005Metric,Switch and terminations
+R36,12.1K,Resistor_SMD:R_0402_1005Metric,Switch and terminations
+U2,XTPS563202DRLR,footprint:XTPS563202DRLR,Switch 1.2 V
+L2,3.3uH,Inductor_SMD:L_Vishay_IHLP-1212,Switch 1.2 V
+C10,100nF,Capacitor_SMD:C_0402_1005Metric,Switch 1.2 V
+C12,22uF,Capacitor_SMD:C_0805_2012Metric,Switch 1.2 V
+C14,22uF,Capacitor_SMD:C_0805_2012Metric,Switch 1.2 V
+R5,5.23K,Resistor_SMD:R_0402_1005Metric,Switch 1.2 V
+R6,10.7K,Resistor_SMD:R_0402_1005Metric,Switch 1.2 V
+C4,10uF,Capacitor_SMD:C_0805_2012Metric,Switch 1.2 V
+C2,10uF,Capacitor_SMD:C_0805_2012Metric,Switch 1.2 V
+U15,XTPS563202DRLR,footprints:XTPS563202DRLR,Switch 3.3 V
+L8,3.3uH,Inductor_SMD:L_Vishay_IHLP-1212,Switch 3.3 V
+C68,100nF,Capacitor_SMD:C_0402_1005Metric,Switch 3.3 V
+C69,22uF,Capacitor_SMD:C_0805_2012Metric,Switch 3.3 V
+C70,22uF,Capacitor_SMD:C_0805_2012Metric,Switch 3.3 V
+R44,5.23K,Resistor_SMD:R_0402_1005Metric,Switch 3.3 V
+R45,1.69K,Resistor_SMD:R_0402_1005Metric,Switch 3.3 V
+C66,10uF,Capacitor_SMD:C_0805_2012Metric,Switch 3.3 V
+C67,10uF,Capacitor_SMD:C_0805_2012Metric,Switch 3.3 V
+U10,XTPS563202DRLR,footprint:XTPS563202DRLR,SSD rail 1
+L3,3.3uH,Inductor_SMD:L_Vishay_IHLP-1212,SSD rail 1
+C40,100nF,Capacitor_SMD:C_0402_1005Metric,SSD rail 1
+C42,22uF,Capacitor_SMD:C_0805_2012Metric,SSD rail 1
+C44,22uF,Capacitor_SMD:C_0805_2012Metric,SSD rail 1
+C18,10uF,Capacitor_SMD:C_0805_2012Metric,SSD rail 1
+C20,10uF,Capacitor_SMD:C_0805_2012Metric,SSD rail 1
+R31,5.23K,Resistor_SMD:R_0402_1005Metric,SSD rail 1
+R32,1.69K,Resistor_SMD:R_0402_1005Metric,SSD rail 1
+U11,XTPS563202DRLR,footprint:XTPS563202DRLR,SSD rail 2
+L4,3.3uH,Inductor_SMD:L_Vishay_IHLP-1212,SSD rail 2
+C41,100nF,Capacitor_SMD:C_0402_1005Metric,SSD rail 2
+C43,22uF,Capacitor_SMD:C_0805_2012Metric,SSD rail 2
+C45,22uF,Capacitor_SMD:C_0805_2012Metric,SSD rail 2
+C21,10uF,Capacitor_SMD:C_0805_2012Metric,SSD rail 2
+C19,10uF,Capacitor_SMD:C_0805_2012Metric,SSD rail 2
+R34,5.23K,Resistor_SMD:R_0402_1005Metric,SSD rail 2
+R35,1.69K,Resistor_SMD:R_0402_1005Metric,SSD rail 2
+U14,XTPS563202DRLR,footprint:XTPS563202DRLR,SSD rail 3
+L6,3.3uH,Inductor_SMD:L_Vishay_IHLP-1212,SSD rail 3
+C61,100nF,Capacitor_SMD:C_0402_1005Metric,SSD rail 3
+C63,22uF,Capacitor_SMD:C_0805_2012Metric,SSD rail 3
+C65,22uF,Capacitor_SMD:C_0805_2012Metric,SSD rail 3
+C51,10uF,Capacitor_SMD:C_0805_2012Metric,SSD rail 3
+C47,10uF,Capacitor_SMD:C_0805_2012Metric,SSD rail 3
+R40,5.23K,Resistor_SMD:R_0402_1005Metric,SSD rail 3
+R41,1.69K,Resistor_SMD:R_0402_1005Metric,SSD rail 3
+U13,XTPS563202DRLR,footprint:XTPS563202DRLR,SSD rail 4
+L5,3.3uH,Inductor_SMD:L_Vishay_IHLP-1212,SSD rail 4
+C60,100nF,Capacitor_SMD:C_0402_1005Metric,SSD rail 4
+C62,22uF,Capacitor_SMD:C_0805_2012Metric,SSD rail 4
+C64,22uF,Capacitor_SMD:C_0805_2012Metric,SSD rail 4
+C46,10uF,Capacitor_SMD:C_0805_2012Metric,SSD rail 4
+C50,10uF,Capacitor_SMD:C_0805_2012Metric,SSD rail 4
+R38,5.23K,Resistor_SMD:R_0402_1005Metric,SSD rail 4
+R39,1.69K,Resistor_SMD:R_0402_1005Metric,SSD rail 4
+J21,12 V shelf input,"TerminalBlock_Phoenix:TerminalBlock_Phoenix_MKDS-1,5-2-5.08_1x02_P5.08mm_Horizontal",Shelf power
+R100,30k,Resistor_SMD:R_0603_1608Metric,Shelf power
+R101,10k,Resistor_SMD:R_0603_1608Metric,Shelf power
+H1,M3 clearance,MountingHole:MountingHole_3.2mm_M3,Mounting
+H2,M3 clearance,MountingHole:MountingHole_3.2mm_M3,Mounting
+H3,M3 clearance,MountingHole:MountingHole_3.2mm_M3,Mounting
+H4,M3 clearance,MountingHole:MountingHole_3.2mm_M3,Mounting

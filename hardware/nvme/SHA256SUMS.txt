@@ -1,0 +1,2 @@
+c8d481f64954c7bdaed8e87bd9a49f3eb11694783a693cce5c8a50174a877c63  fabrication/Blade-A1-fab.zip
+510f52ccea9260dd490f071c6a117461e3777997b876b602aa4ad9c9597892d1  fabrication/Carrier-A1-fab.zip

@@ -1,0 +1,18 @@
+Quantity,Location,Manufacturer,Part or specification,Assembly note
+1,J2,TE Connectivity,1-2199230-6,4.2 mm height code M socket
+1,J3,Phoenix Contact,1715721,"5.08 mm pitch MKDS 1.5/2; dedicated regulated 5 V input"
+4,J4 J5 J6 J7,Molex,43650-0215,Micro-Fit 3.0 single-row vertical 2-circuit
+4,F1 F2 F3 F4,Littelfuse,0466002.NR,1206 fast-acting 2 A
+1,R1,Yageo,RC0603FR-0710KL,10 kilohm 1 percent 0603
+1,C1,Murata,GRM21BR71A106KE51L,10 uF 10 V X7R 0805
+1,C2,Murata,GRM21BR71H104KA01L,100 nF 50 V X7R 0805
+1,J2 module,ASRock Industrial,M2-SATA-4P,3042 PCIe x1 ASM1064 with four SATA ports; install after reflow
+1,H5,Mechanical,M2 through-fastener with 2.5 mm spacer and nut,Adjust hardware to hold module level; limit protrusion below PCB
+4,H1 H2 H3 H4,Mechanical,M3 x 8 mm screws,For mounting to printed posts
+1,Cassette,Printed,sata-pcb-cassette.stl,Reuses existing bay
+4,Data,Generic,7-pin SATA data cables,Low-profile plugs and lengths for the test shelf
+4,Power harness,Molex,43645-0200,2-pin single-row mating receptacle
+8,Power harness,Molex,43030-0007,20–24 AWG female crimp terminal; use listed wire
+4,Drive end,Generic,15-pin SATA power receptacle pigtail,Populate 5 V and ground per wiring table
+1,Host,Generic,PCIe x1 or wider full-signal passive ribbon riser,Must supply 3.3 V common reference clock reset and lane 0
+1,Shelf power,System,Protected regulated 5 V feed with common ground,Size to actual four-drive load

@@ -1,0 +1,20 @@
+Reference,Value,Footprint,Circuit
+J1,PCIe x1 shelf uplink,Connector_PCBEdge:BUS_PCIexpress_x1,Host interface
+J2,TE 1-2199230-6 M-key,Local:1-2199230-6,Controller module
+H5,M2 module retention,MountingHole:MountingHole_2.2mm_M2,Controller module
+H1,M3 clearance,MountingHole:MountingHole_3.2mm_M3,Mounting
+H2,M3 clearance,MountingHole:MountingHole_3.2mm_M3,Mounting
+H3,M3 clearance,MountingHole:MountingHole_3.2mm_M3,Mounting
+H4,M3 clearance,MountingHole:MountingHole_3.2mm_M3,Mounting
+R1,10k,Resistor_SMD:R_0603_1608Metric,Controller module
+C1,10uF,Capacitor_SMD:C_0805_2012Metric,Controller module
+C2,100nF,Capacitor_SMD:C_0805_2012Metric,Controller module
+J3,"MKDS 1,5/2-5,08","TerminalBlock_Phoenix:TerminalBlock_Phoenix_MKDS-1,5-2-5.08_1x02_P5.08mm_Horizontal",Drive power
+F1,2A 0466002.NR,Fuse:Fuse_1206_3216Metric,Drive power
+J4,43650-0215,Connector_Molex:Molex_Micro-Fit_3.0_43650-0215_1x02_P3.00mm_Vertical,Drive power
+F2,2A 0466002.NR,Fuse:Fuse_1206_3216Metric,Drive power
+J5,43650-0215,Connector_Molex:Molex_Micro-Fit_3.0_43650-0215_1x02_P3.00mm_Vertical,Drive power
+F3,2A 0466002.NR,Fuse:Fuse_1206_3216Metric,Drive power
+J6,43650-0215,Connector_Molex:Molex_Micro-Fit_3.0_43650-0215_1x02_P3.00mm_Vertical,Drive power
+F4,2A 0466002.NR,Fuse:Fuse_1206_3216Metric,Drive power
+J7,43650-0215,Connector_Molex:Molex_Micro-Fit_3.0_43650-0215_1x02_P3.00mm_Vertical,Drive power

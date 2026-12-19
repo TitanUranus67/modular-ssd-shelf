@@ -2,6 +2,10 @@
 
 A 3D-printable drive bay for reusing small SSDs with an Unraid server. Each removable cassette holds four drives. The proposed 32-drive shelf combines eight cassettes and connects to the host through an external PCIe expansion link.
 
+![Four SATA drives stacked in the printed cassette, with cables routed through the shared rear clamp](mechanical/sata-clamp-assembly.webp)
+
+The original cabled SATA tray installed in the common bay. Drives, plugs and cable paths illustrate the intended routing.
+
 **Prototype status.** Development stopped before fabrication. The quote for five bare NVMe blade PCBs was US$751.48 plus $26.55 shipping ($778.03 total). One four-drive NVMe cassette also needs a switch carrier, components and assembly. The CAD and fabrication files are published here for anyone who wants to inspect or adapt the work.
 
 | Start here | What you'll find |

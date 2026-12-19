@@ -1,0 +1,61 @@
+(version 1)
+(rule "Intra-pair skew PCIe_CLK_P"
+  (condition "A.NetName == 'PCIe_CLK_P' || A.NetName == 'PCIe_CLK_N'")
+  (constraint skew (max 0.05mm)))
+(rule "Intra-pair skew PCIe_CLK_P_1"
+  (condition "A.NetName == 'PCIe_CLK_P_1' || A.NetName == 'PCIe_CLK_N_1'")
+  (constraint skew (max 0.05mm)))
+(rule "Intra-pair skew PCIe_CLK_P_2"
+  (condition "A.NetName == 'PCIe_CLK_P_2' || A.NetName == 'PCIe_CLK_N_2'")
+  (constraint skew (max 0.05mm)))
+(rule "Intra-pair skew PCIe_CLK_P_3"
+  (condition "A.NetName == 'PCIe_CLK_P_3' || A.NetName == 'PCIe_CLK_N_3'")
+  (constraint skew (max 0.05mm)))
+(rule "Intra-pair skew PCIe_CLK_P_4"
+  (condition "A.NetName == 'PCIe_CLK_P_4' || A.NetName == 'PCIe_CLK_N_4'")
+  (constraint skew (max 0.05mm)))
+(rule "Intra-pair skew PCIe_RX_P"
+  (condition "A.NetName == 'PCIe_RX_P' || A.NetName == 'PCIe_RX_N'")
+  (constraint skew (max 0.05mm)))
+(rule "Intra-pair skew PCIe_RX_P_1"
+  (condition "A.NetName == 'PCIe_RX_P_1' || A.NetName == 'PCIe_RX_N_1'")
+  (constraint skew (max 0.05mm)))
+(rule "Intra-pair skew PCIe_RX_P_2"
+  (condition "A.NetName == 'PCIe_RX_P_2' || A.NetName == 'PCIe_RX_N_2'")
+  (constraint skew (max 0.05mm)))
+(rule "Intra-pair skew PCIe_RX_P_3"
+  (condition "A.NetName == 'PCIe_RX_P_3' || A.NetName == 'PCIe_RX_N_3'")
+  (constraint skew (max 0.05mm)))
+(rule "Intra-pair skew PCIe_RX_P_4"
+  (condition "A.NetName == 'PCIe_RX_P_4' || A.NetName == 'PCIe_RX_N_4'")
+  (constraint skew (max 0.05mm)))
+(rule "Intra-pair skew PCIe_TX_P"
+  (condition "A.NetName == 'PCIe_TX_P' || A.NetName == 'PCIe_TX_N'")
+  (constraint skew (max 0.05mm)))
+(rule "Intra-pair skew PCIe_TX_P_1"
+  (condition "A.NetName == 'PCIe_TX_P_1' || A.NetName == 'PCIe_TX_N_1'")
+  (constraint skew (max 0.05mm)))
+(rule "Intra-pair skew PCIe_TX_P_2"
+  (condition "A.NetName == 'PCIe_TX_P_2' || A.NetName == 'PCIe_TX_N_2'")
+  (constraint skew (max 0.05mm)))
+(rule "Intra-pair skew PCIe_TX_P_3"
+  (condition "A.NetName == 'PCIe_TX_P_3' || A.NetName == 'PCIe_TX_N_3'")
+  (constraint skew (max 0.05mm)))
+(rule "Intra-pair skew PCIe_TX_P_4"
+  (condition "A.NetName == 'PCIe_TX_P_4' || A.NetName == 'PCIe_TX_N_4'")
+  (constraint skew (max 0.05mm)))
+(rule "Intra-pair skew U12-TXP_1"
+  (condition "A.NetName == 'U12-TXP_1' || A.NetName == 'U12-TXN_1'")
+  (constraint skew (max 0.05mm)))
+(rule "Intra-pair skew U12-TXP_2"
+  (condition "A.NetName == 'U12-TXP_2' || A.NetName == 'U12-TXN_2'")
+  (constraint skew (max 0.05mm)))
+(rule "Intra-pair skew U12-TXP_3"
+  (condition "A.NetName == 'U12-TXP_3' || A.NetName == 'U12-TXN_3'")
+  (constraint skew (max 0.05mm)))
+(rule "Intra-pair skew U12-TXP_4"
+  (condition "A.NetName == 'U12-TXP_4' || A.NetName == 'U12-TXN_4'")
+  (constraint skew (max 0.05mm)))
+(rule "Intra-pair skew U12-TXP_IN"
+  (condition "A.NetName == 'U12-TXP_IN' || A.NetName == 'U12-TXN_IN'")
+  (constraint skew (max 0.05mm)))

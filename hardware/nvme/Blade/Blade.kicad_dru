@@ -1,0 +1,10 @@
+(version 1)
+(rule "Intra-pair skew PCIe_CLK_P"
+  (condition "A.NetName == 'PCIe_CLK_P' || A.NetName == 'PCIe_CLK_N'")
+  (constraint skew (max 0.05mm)))
+(rule "Intra-pair skew PCIe_RX_P"
+  (condition "A.NetName == 'PCIe_RX_P' || A.NetName == 'PCIe_RX_N'")
+  (constraint skew (max 0.05mm)))
+(rule "Intra-pair skew PCIe_TX_P"
+  (condition "A.NetName == 'PCIe_TX_P' || A.NetName == 'PCIe_TX_N'")
+  (constraint skew (max 0.05mm)))

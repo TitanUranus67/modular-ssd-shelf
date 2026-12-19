@@ -1,0 +1,5886 @@
+(kicad_sch
+	(version 20250114)
+	(generator "eeschema")
+	(uuid c3a5412f-e25f-5585-8cf7-0365a51347a8)
+	(paper "User" 1120 570)
+	(lib_symbols
+		(symbol "Shelf:SATA_J1"
+			(pin_names
+				(offset 0.45)
+			)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "J"
+				(at 0.0000 2.0000 0)
+				(effects
+					(font
+						(size 1.0 1.0)
+					)
+					(justify left)
+				)
+			)
+			(property "Value" "PCIe x1 shelf uplink"
+				(at 0.0000 4.0000 0)
+				(effects
+					(font
+						(size 1.0 1.0)
+					)
+					(justify left)
+				)
+			)
+			(symbol "SATA_J1_0_1"
+				(rectangle
+					(start -12.7 0)
+					(end 12.7 -48.7200)
+					(stroke
+						(width 0.2)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+			)
+			(symbol "SATA_J1_1_1"
+				(pin passive line
+					(at -15.2400 -2.5400 0)
+					(length 2.54)
+					(name "PRSNT1#"
+						(effects
+							(font
+								(size 0.8 0.8)
+							)
+						)
+					)
+					(number "A1"
+						(effects
+							(font
+								(size 0.75 0.75)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -15.2400 -5.0800 0)
+					(length 2.54)
+					(name "A2"
+						(effects
+							(font
+								(size 0.8 0.8)
+							)
+						)
+					)
+					(number "A2"
+						(effects
+							(font
+								(size 0.75 0.75)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -15.2400 -7.6200 0)
+					(length 2.54)
+					(name "A3"
+						(effects
+							(font
+								(size 0.8 0.8)
+							)
+						)
+					)
+					(number "A3"
+						(effects
+							(font
+								(size 0.75 0.75)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -15.2400 -10.1600 0)
+					(length 2.54)
+					(name "GND"
+						(effects
+							(font
+								(size 0.8 0.8)
+							)
+						)
+					)
+					(number "A4"
+						(effects
+							(font
+								(size 0.75 0.75)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -15.2400 -12.7000 0)
+					(length 2.54)
+					(name "A5"
+						(effects
+							(font
+								(size 0.8 0.8)
+							)
+						)
+					)
+					(number "A5"
+						(effects
+							(font
+								(size 0.75 0.75)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -15.2400 -15.2400 0)
+					(length 2.54)
+					(name "A6"
+						(effects
+							(font
+								(size 0.8 0.8)
+							)
+						)
+					)
+					(number "A6"
+						(effects
+							(font
+								(size 0.75 0.75)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -15.2400 -17.7800 0)
+					(length 2.54)
+					(name "A7"
+						(effects
+							(font
+								(size 0.8 0.8)
+							)
+						)
+					)
+					(number "A7"
+						(effects
+							(font
+								(size 0.75 0.75)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -15.2400 -20.3200 0)
+					(length 2.54)
+					(name "A8"
+						(effects
+							(font
+								(size 0.8 0.8)
+							)
+						)
+					)
+					(number "A8"
+						(effects
+							(font
+								(size 0.75 0.75)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -15.2400 -22.8600 0)
+					(length 2.54)
+					(name "SLOT_3V3"
+						(effects
+							(font
+								(size 0.8 0.8)
+							)
+						)
+					)
+					(number "A9"
+						(effects
+							(font
+								(size 0.75 0.75)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -15.2400 -25.4000 0)
+					(length 2.54)
+					(name "B1"
+						(effects
+							(font
+								(size 0.8 0.8)
+							)
+						)
+					)
+					(number "B1"
+						(effects
+							(font
+								(size 0.75 0.75)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -15.2400 -27.9400 0)
+					(length 2.54)
+					(name "B2"
+						(effects
+							(font
+								(size 0.8 0.8)
+							)
+						)
+					)
+					(number "B2"
+						(effects
+							(font
+								(size 0.75 0.75)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -15.2400 -30.4800 0)
+					(length 2.54)
+					(name "B3"
+						(effects
+							(font
+								(size 0.8 0.8)
+							)
+						)
+					)
+					(number "B3"
+						(effects
+							(font
+								(size 0.75 0.75)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -15.2400 -33.0200 0)
+					(length 2.54)
+					(name "GND"
+						(effects
+							(font
+								(size 0.8 0.8)
+							)
+						)
+					)
+					(number "B4"
+						(effects
+							(font
+								(size 0.75 0.75)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -15.2400 -35.5600 0)
+					(length 2.54)
+					(name "B5"
+						(effects
+							(font
+								(size 0.8 0.8)
+							)
+						)
+					)
+					(number "B5"
+						(effects
+							(font
+								(size 0.75 0.75)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -15.2400 -38.1000 0)
+					(length 2.54)
+					(name "B6"
+						(effects
+							(font
+								(size 0.8 0.8)
+							)
+						)
+					)
+					(number "B6"
+						(effects
+							(font
+								(size 0.75 0.75)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -15.2400 -40.6400 0)
+					(length 2.54)
+					(name "GND"
+						(effects
+							(font
+								(size 0.8 0.8)
+							)
+						)
+					)
+					(number "B7"
+						(effects
+							(font
+								(size 0.75 0.75)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -15.2400 -43.1800 0)
+					(length 2.54)
+					(name "SLOT_3V3"
+						(effects
+							(font
+								(size 0.8 0.8)
+							)
+						)
+					)
+					(number "B8"
+						(effects
+							(font
+								(size 0.75 0.75)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -15.2400 -45.7200 0)
+					(length 2.54)
+					(name "B9"
+						(effects
+							(font
+								(size 0.8 0.8)
+							)
+						)
+					)
+					(number "B9"
+						(effects
+							(font
+								(size 0.75 0.75)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 15.2400 -2.5400 180)
+					(length 2.54)
+					(name "SLOT_3V3"
+						(effects
+							(font
+								(size 0.8 0.8)
+							)
+						)
+					)
+					(number "A10"
+						(effects
+							(font
+								(size 0.75 0.75)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 15.2400 -5.0800 180)
+					(length 2.54)
+					(name "PERST#"
+						(effects
+							(font
+								(size 0.8 0.8)
+							)
+						)
+					)
+					(number "A11"
+						(effects
+							(font
+								(size 0.75 0.75)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 15.2400 -7.6200 180)
+					(length 2.54)
+					(name "GND"
+						(effects
+							(font
+								(size 0.8 0.8)
+							)
+						)
+					)
+					(number "A12"
+						(effects
+							(font
+								(size 0.75 0.75)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 15.2400 -10.1600 180)
+					(length 2.54)
+					(name "REFCLK+"
+						(effects
+							(font
+								(size 0.8 0.8)
+							)
+						)
+					)
+					(number "A13"
+						(effects
+							(font
+								(size 0.75 0.75)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 15.2400 -12.7000 180)
+					(length 2.54)
+					(name "REFCLK-"
+						(effects
+							(font
+								(size 0.8 0.8)
+							)
+						)
+					)
+					(number "A14"
+						(effects
+							(font
+								(size 0.75 0.75)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 15.2400 -15.2400 180)
+					(length 2.54)
+					(name "GND"
+						(effects
+							(font
+								(size 0.8 0.8)
+							)
+						)
+					)
+					(number "A15"
+						(effects
+							(font
+								(size 0.75 0.75)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 15.2400 -17.7800 180)
+					(length 2.54)
+					(name "PERp0"
+						(effects
+							(font
+								(size 0.8 0.8)
+							)
+						)
+					)
+					(number "A16"
+						(effects
+							(font
+								(size 0.75 0.75)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 15.2400 -20.3200 180)
+					(length 2.54)
+					(name "PERn0"
+						(effects
+							(font
+								(size 0.8 0.8)
+							)
+						)
+					)
+					(number "A17"
+						(effects
+							(font
+								(size 0.75 0.75)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 15.2400 -22.8600 180)
+					(length 2.54)
+					(name "GND"
+						(effects
+							(font
+								(size 0.8 0.8)
+							)
+						)
+					)
+					(number "A18"
+						(effects
+							(font
+								(size 0.75 0.75)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 15.2400 -25.4000 180)
+					(length 2.54)
+					(name "B10"
+						(effects
+							(font
+								(size 0.8 0.8)
+							)
+						)
+					)
+					(number "B10"
+						(effects
+							(font
+								(size 0.75 0.75)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 15.2400 -27.9400 180)
+					(length 2.54)
+					(name "B11"
+						(effects
+							(font
+								(size 0.8 0.8)
+							)
+						)
+					)
+					(number "B11"
+						(effects
+							(font
+								(size 0.75 0.75)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 15.2400 -30.4800 180)
+					(length 2.54)
+					(name "B12"
+						(effects
+							(font
+								(size 0.8 0.8)
+							)
+						)
+					)
+					(number "B12"
+						(effects
+							(font
+								(size 0.75 0.75)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 15.2400 -33.0200 180)
+					(length 2.54)
+					(name "GND"
+						(effects
+							(font
+								(size 0.8 0.8)
+							)
+						)
+					)
+					(number "B13"
+						(effects
+							(font
+								(size 0.75 0.75)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 15.2400 -35.5600 180)
+					(length 2.54)
+					(name "PETp0"
+						(effects
+							(font
+								(size 0.8 0.8)
+							)
+						)
+					)
+					(number "B14"
+						(effects
+							(font
+								(size 0.75 0.75)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 15.2400 -38.1000 180)
+					(length 2.54)
+					(name "PETn0"
+						(effects
+							(font
+								(size 0.8 0.8)
+							)
+						)
+					)
+					(number "B15"
+						(effects
+							(font
+								(size 0.75 0.75)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 15.2400 -40.6400 180)
+					(length 2.54)
+					(name "GND"
+						(effects
+							(font
+								(size 0.8 0.8)
+							)
+						)
+					)
+					(number "B16"
+						(effects
+							(font
+								(size 0.75 0.75)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 15.2400 -43.1800 180)
+					(length 2.54)
+					(name "PRSNT2#"
+						(effects
+							(font
+								(size 0.8 0.8)
+							)
+						)
+					)
+					(number "B17"
+						(effects
+							(font
+								(size 0.75 0.75)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 15.2400 -45.7200 180)
+					(length 2.54)
+					(name "GND"
+						(effects
+							(font
+								(size 0.8 0.8)
+							)
+						)
+					)
+					(number "B18"
+						(effects
+							(font
+								(size 0.75 0.75)
+							)
+						)
+					)
+				)
+			)
+		)
+		(symbol "Shelf:SATA_J2"
+			(pin_names
+				(offset 0.45)
+			)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "J"
+				(at 0.0000 2.0000 0)
+				(effects
+					(font
+						(size 1.0 1.0)
+					)
+					(justify left)
+				)
+			)
+			(property "Value" "TE 1-2199230-6 M-key"
+				(at 0.0000 4.0000 0)
+				(effects
+					(font
+						(size 1.0 1.0)
+					)
+					(justify left)
+				)
+			)
+			(symbol "SATA_J2_0_1"
+				(rectangle
+					(start -12.7 0)
+					(end 12.7 -91.9000)
+					(stroke
+						(width 0.2)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+			)
+			(symbol "SATA_J2_1_1"
+				(pin passive line
+					(at -15.2400 -2.5400 0)
+					(length 2.54)
+					(name "GND"
+						(effects
+							(font
+								(size 0.8 0.8)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 0.75 0.75)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -15.2400 -5.0800 0)
+					(length 2.54)
+					(name "SLOT_3V3"
+						(effects
+							(font
+								(size 0.8 0.8)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 0.75 0.75)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -15.2400 -7.6200 0)
+					(length 2.54)
+					(name "GND"
+						(effects
+							(font
+								(size 0.8 0.8)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 0.75 0.75)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -15.2400 -10.1600 0)
+					(length 2.54)
+					(name "SLOT_3V3"
+						(effects
+							(font
+								(size 0.8 0.8)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 0.75 0.75)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -15.2400 -12.7000 0)
+					(length 2.54)
+					(name "NC"
+						(effects
+							(font
+								(size 0.8 0.8)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 0.75 0.75)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -15.2400 -15.2400 0)
+					(length 2.54)
+					(name "NC"
+						(effects
+							(font
+								(size 0.8 0.8)
+							)
+						)
+					)
+					(number "6"
+						(effects
+							(font
+								(size 0.75 0.75)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -15.2400 -17.7800 0)
+					(length 2.54)
+					(name "NC"
+						(effects
+							(font
+								(size 0.8 0.8)
+							)
+						)
+					)
+					(number "7"
+						(effects
+							(font
+								(size 0.75 0.75)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -15.2400 -20.3200 0)
+					(length 2.54)
+					(name "NC"
+						(effects
+							(font
+								(size 0.8 0.8)
+							)
+						)
+					)
+					(number "8"
+						(effects
+							(font
+								(size 0.75 0.75)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -15.2400 -22.8600 0)
+					(length 2.54)
+					(name "GND"
+						(effects
+							(font
+								(size 0.8 0.8)
+							)
+						)
+					)
+					(number "9"
+						(effects
+							(font
+								(size 0.75 0.75)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -15.2400 -25.4000 0)
+					(length 2.54)
+					(name "NC"
+						(effects
+							(font
+								(size 0.8 0.8)
+							)
+						)
+					)
+					(number "10"
+						(effects
+							(font
+								(size 0.75 0.75)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -15.2400 -27.9400 0)
+					(length 2.54)
+					(name "NC"
+						(effects
+							(font
+								(size 0.8 0.8)
+							)
+						)
+					)
+					(number "11"
+						(effects
+							(font
+								(size 0.75 0.75)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -15.2400 -30.4800 0)
+					(length 2.54)
+					(name "SLOT_3V3"
+						(effects
+							(font
+								(size 0.8 0.8)
+							)
+						)
+					)
+					(number "12"
+						(effects
+							(font
+								(size 0.75 0.75)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -15.2400 -33.0200 0)
+					(length 2.54)
+					(name "NC"
+						(effects
+							(font
+								(size 0.8 0.8)
+							)
+						)
+					)
+					(number "13"
+						(effects
+							(font
+								(size 0.75 0.75)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -15.2400 -35.5600 0)
+					(length 2.54)
+					(name "SLOT_3V3"
+						(effects
+							(font
+								(size 0.8 0.8)
+							)
+						)
+					)
+					(number "14"
+						(effects
+							(font
+								(size 0.75 0.75)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -15.2400 -38.1000 0)
+					(length 2.54)
+					(name "GND"
+						(effects
+							(font
+								(size 0.8 0.8)
+							)
+						)
+					)
+					(number "15"
+						(effects
+							(font
+								(size 0.75 0.75)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -15.2400 -40.6400 0)
+					(length 2.54)
+					(name "SLOT_3V3"
+						(effects
+							(font
+								(size 0.8 0.8)
+							)
+						)
+					)
+					(number "16"
+						(effects
+							(font
+								(size 0.75 0.75)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -15.2400 -43.1800 0)
+					(length 2.54)
+					(name "NC"
+						(effects
+							(font
+								(size 0.8 0.8)
+							)
+						)
+					)
+					(number "17"
+						(effects
+							(font
+								(size 0.75 0.75)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -15.2400 -45.7200 0)
+					(length 2.54)
+					(name "SLOT_3V3"
+						(effects
+							(font
+								(size 0.8 0.8)
+							)
+						)
+					)
+					(number "18"
+						(effects
+							(font
+								(size 0.75 0.75)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -15.2400 -48.2600 0)
+					(length 2.54)
+					(name "NC"
+						(effects
+							(font
+								(size 0.8 0.8)
+							)
+						)
+					)
+					(number "19"
+						(effects
+							(font
+								(size 0.75 0.75)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -15.2400 -50.8000 0)
+					(length 2.54)
+					(name "NC"
+						(effects
+							(font
+								(size 0.8 0.8)
+							)
+						)
+					)
+					(number "20"
+						(effects
+							(font
+								(size 0.75 0.75)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -15.2400 -53.3400 0)
+					(length 2.54)
+					(name "GND"
+						(effects
+							(font
+								(size 0.8 0.8)
+							)
+						)
+					)
+					(number "21"
+						(effects
+							(font
+								(size 0.75 0.75)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -15.2400 -55.8800 0)
+					(length 2.54)
+					(name "NC"
+						(effects
+							(font
+								(size 0.8 0.8)
+							)
+						)
+					)
+					(number "22"
+						(effects
+							(font
+								(size 0.75 0.75)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -15.2400 -58.4200 0)
+					(length 2.54)
+					(name "NC"
+						(effects
+							(font
+								(size 0.8 0.8)
+							)
+						)
+					)
+					(number "23"
+						(effects
+							(font
+								(size 0.75 0.75)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -15.2400 -60.9600 0)
+					(length 2.54)
+					(name "NC"
+						(effects
+							(font
+								(size 0.8 0.8)
+							)
+						)
+					)
+					(number "24"
+						(effects
+							(font
+								(size 0.75 0.75)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -15.2400 -63.5000 0)
+					(length 2.54)
+					(name "NC"
+						(effects
+							(font
+								(size 0.8 0.8)
+							)
+						)
+					)
+					(number "25"
+						(effects
+							(font
+								(size 0.75 0.75)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -15.2400 -66.0400 0)
+					(length 2.54)
+					(name "NC"
+						(effects
+							(font
+								(size 0.8 0.8)
+							)
+						)
+					)
+					(number "26"
+						(effects
+							(font
+								(size 0.75 0.75)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -15.2400 -68.5800 0)
+					(length 2.54)
+					(name "GND"
+						(effects
+							(font
+								(size 0.8 0.8)
+							)
+						)
+					)
+					(number "27"
+						(effects
+							(font
+								(size 0.75 0.75)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -15.2400 -71.1200 0)
+					(length 2.54)
+					(name "NC"
+						(effects
+							(font
+								(size 0.8 0.8)
+							)
+						)
+					)
+					(number "28"
+						(effects
+							(font
+								(size 0.75 0.75)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -15.2400 -73.6600 0)
+					(length 2.54)
+					(name "NC"
+						(effects
+							(font
+								(size 0.8 0.8)
+							)
+						)
+					)
+					(number "29"
+						(effects
+							(font
+								(size 0.75 0.75)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -15.2400 -76.2000 0)
+					(length 2.54)
+					(name "NC"
+						(effects
+							(font
+								(size 0.8 0.8)
+							)
+						)
+					)
+					(number "30"
+						(effects
+							(font
+								(size 0.75 0.75)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -15.2400 -78.7400 0)
+					(length 2.54)
+					(name "NC"
+						(effects
+							(font
+								(size 0.8 0.8)
+							)
+						)
+					)
+					(number "31"
+						(effects
+							(font
+								(size 0.75 0.75)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -15.2400 -81.2800 0)
+					(length 2.54)
+					(name "NC"
+						(effects
+							(font
+								(size 0.8 0.8)
+							)
+						)
+					)
+					(number "32"
+						(effects
+							(font
+								(size 0.75 0.75)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -15.2400 -83.8200 0)
+					(length 2.54)
+					(name "GND"
+						(effects
+							(font
+								(size 0.8 0.8)
+							)
+						)
+					)
+					(number "33"
+						(effects
+							(font
+								(size 0.75 0.75)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -15.2400 -86.3600 0)
+					(length 2.54)
+					(name "NC"
+						(effects
+							(font
+								(size 0.8 0.8)
+							)
+						)
+					)
+					(number "34"
+						(effects
+							(font
+								(size 0.75 0.75)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -15.2400 -88.9000 0)
+					(length 2.54)
+					(name "NC"
+						(effects
+							(font
+								(size 0.8 0.8)
+							)
+						)
+					)
+					(number "35"
+						(effects
+							(font
+								(size 0.75 0.75)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 15.2400 -2.5400 180)
+					(length 2.54)
+					(name "NC"
+						(effects
+							(font
+								(size 0.8 0.8)
+							)
+						)
+					)
+					(number "36"
+						(effects
+							(font
+								(size 0.75 0.75)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 15.2400 -5.0800 180)
+					(length 2.54)
+					(name "NC"
+						(effects
+							(font
+								(size 0.8 0.8)
+							)
+						)
+					)
+					(number "37"
+						(effects
+							(font
+								(size 0.75 0.75)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 15.2400 -7.6200 180)
+					(length 2.54)
+					(name "NC"
+						(effects
+							(font
+								(size 0.8 0.8)
+							)
+						)
+					)
+					(number "38"
+						(effects
+							(font
+								(size 0.75 0.75)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 15.2400 -10.1600 180)
+					(length 2.54)
+					(name "GND"
+						(effects
+							(font
+								(size 0.8 0.8)
+							)
+						)
+					)
+					(number "39"
+						(effects
+							(font
+								(size 0.75 0.75)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 15.2400 -12.7000 180)
+					(length 2.54)
+					(name "NC"
+						(effects
+							(font
+								(size 0.8 0.8)
+							)
+						)
+					)
+					(number "40"
+						(effects
+							(font
+								(size 0.75 0.75)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 15.2400 -15.2400 180)
+					(length 2.54)
+					(name "PETXN0"
+						(effects
+							(font
+								(size 0.8 0.8)
+							)
+						)
+					)
+					(number "41"
+						(effects
+							(font
+								(size 0.75 0.75)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 15.2400 -17.7800 180)
+					(length 2.54)
+					(name "NC"
+						(effects
+							(font
+								(size 0.8 0.8)
+							)
+						)
+					)
+					(number "42"
+						(effects
+							(font
+								(size 0.75 0.75)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 15.2400 -20.3200 180)
+					(length 2.54)
+					(name "PETXP0"
+						(effects
+							(font
+								(size 0.8 0.8)
+							)
+						)
+					)
+					(number "43"
+						(effects
+							(font
+								(size 0.75 0.75)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 15.2400 -22.8600 180)
+					(length 2.54)
+					(name "NC"
+						(effects
+							(font
+								(size 0.8 0.8)
+							)
+						)
+					)
+					(number "44"
+						(effects
+							(font
+								(size 0.75 0.75)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 15.2400 -25.4000 180)
+					(length 2.54)
+					(name "GND"
+						(effects
+							(font
+								(size 0.8 0.8)
+							)
+						)
+					)
+					(number "45"
+						(effects
+							(font
+								(size 0.75 0.75)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 15.2400 -27.9400 180)
+					(length 2.54)
+					(name "NC"
+						(effects
+							(font
+								(size 0.8 0.8)
+							)
+						)
+					)
+					(number "46"
+						(effects
+							(font
+								(size 0.75 0.75)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 15.2400 -30.4800 180)
+					(length 2.54)
+					(name "PERXN0"
+						(effects
+							(font
+								(size 0.8 0.8)
+							)
+						)
+					)
+					(number "47"
+						(effects
+							(font
+								(size 0.75 0.75)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 15.2400 -33.0200 180)
+					(length 2.54)
+					(name "NC"
+						(effects
+							(font
+								(size 0.8 0.8)
+							)
+						)
+					)
+					(number "48"
+						(effects
+							(font
+								(size 0.75 0.75)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 15.2400 -35.5600 180)
+					(length 2.54)
+					(name "PERXP0"
+						(effects
+							(font
+								(size 0.8 0.8)
+							)
+						)
+					)
+					(number "49"
+						(effects
+							(font
+								(size 0.75 0.75)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 15.2400 -38.1000 180)
+					(length 2.54)
+					(name "PERST#"
+						(effects
+							(font
+								(size 0.8 0.8)
+							)
+						)
+					)
+					(number "50"
+						(effects
+							(font
+								(size 0.75 0.75)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 15.2400 -40.6400 180)
+					(length 2.54)
+					(name "GND"
+						(effects
+							(font
+								(size 0.8 0.8)
+							)
+						)
+					)
+					(number "51"
+						(effects
+							(font
+								(size 0.75 0.75)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 15.2400 -43.1800 180)
+					(length 2.54)
+					(name "CLKREQ#"
+						(effects
+							(font
+								(size 0.8 0.8)
+							)
+						)
+					)
+					(number "52"
+						(effects
+							(font
+								(size 0.75 0.75)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 15.2400 -45.7200 180)
+					(length 2.54)
+					(name "REFCLKN"
+						(effects
+							(font
+								(size 0.8 0.8)
+							)
+						)
+					)
+					(number "53"
+						(effects
+							(font
+								(size 0.75 0.75)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 15.2400 -48.2600 180)
+					(length 2.54)
+					(name "NC"
+						(effects
+							(font
+								(size 0.8 0.8)
+							)
+						)
+					)
+					(number "54"
+						(effects
+							(font
+								(size 0.75 0.75)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 15.2400 -50.8000 180)
+					(length 2.54)
+					(name "REFCLKP"
+						(effects
+							(font
+								(size 0.8 0.8)
+							)
+						)
+					)
+					(number "55"
+						(effects
+							(font
+								(size 0.75 0.75)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 15.2400 -53.3400 180)
+					(length 2.54)
+					(name "NC"
+						(effects
+							(font
+								(size 0.8 0.8)
+							)
+						)
+					)
+					(number "56"
+						(effects
+							(font
+								(size 0.75 0.75)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 15.2400 -55.8800 180)
+					(length 2.54)
+					(name "GND"
+						(effects
+							(font
+								(size 0.8 0.8)
+							)
+						)
+					)
+					(number "57"
+						(effects
+							(font
+								(size 0.75 0.75)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 15.2400 -58.4200 180)
+					(length 2.54)
+					(name "NC"
+						(effects
+							(font
+								(size 0.8 0.8)
+							)
+						)
+					)
+					(number "58"
+						(effects
+							(font
+								(size 0.75 0.75)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 15.2400 -60.9600 180)
+					(length 2.54)
+					(name "NC"
+						(effects
+							(font
+								(size 0.8 0.8)
+							)
+						)
+					)
+					(number "67"
+						(effects
+							(font
+								(size 0.75 0.75)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 15.2400 -63.5000 180)
+					(length 2.54)
+					(name "NC"
+						(effects
+							(font
+								(size 0.8 0.8)
+							)
+						)
+					)
+					(number "68"
+						(effects
+							(font
+								(size 0.75 0.75)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 15.2400 -66.0400 180)
+					(length 2.54)
+					(name "NC"
+						(effects
+							(font
+								(size 0.8 0.8)
+							)
+						)
+					)
+					(number "69"
+						(effects
+							(font
+								(size 0.75 0.75)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 15.2400 -68.5800 180)
+					(length 2.54)
+					(name "SLOT_3V3"
+						(effects
+							(font
+								(size 0.8 0.8)
+							)
+						)
+					)
+					(number "70"
+						(effects
+							(font
+								(size 0.75 0.75)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 15.2400 -71.1200 180)
+					(length 2.54)
+					(name "GND"
+						(effects
+							(font
+								(size 0.8 0.8)
+							)
+						)
+					)
+					(number "71"
+						(effects
+							(font
+								(size 0.75 0.75)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 15.2400 -73.6600 180)
+					(length 2.54)
+					(name "SLOT_3V3"
+						(effects
+							(font
+								(size 0.8 0.8)
+							)
+						)
+					)
+					(number "72"
+						(effects
+							(font
+								(size 0.75 0.75)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 15.2400 -76.2000 180)
+					(length 2.54)
+					(name "GND"
+						(effects
+							(font
+								(size 0.8 0.8)
+							)
+						)
+					)
+					(number "73"
+						(effects
+							(font
+								(size 0.75 0.75)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 15.2400 -78.7400 180)
+					(length 2.54)
+					(name "SLOT_3V3"
+						(effects
+							(font
+								(size 0.8 0.8)
+							)
+						)
+					)
+					(number "74"
+						(effects
+							(font
+								(size 0.75 0.75)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 15.2400 -81.2800 180)
+					(length 2.54)
+					(name "GND"
+						(effects
+							(font
+								(size 0.8 0.8)
+							)
+						)
+					)
+					(number "75"
+						(effects
+							(font
+								(size 0.75 0.75)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 15.2400 -83.8200 180)
+					(length 2.54)
+					(name "SHIELD"
+						(effects
+							(font
+								(size 0.8 0.8)
+							)
+						)
+					)
+					(number "76"
+						(effects
+							(font
+								(size 0.75 0.75)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 15.2400 -86.3600 180)
+					(length 2.54)
+					(name "SHIELD"
+						(effects
+							(font
+								(size 0.8 0.8)
+							)
+						)
+					)
+					(number "77"
+						(effects
+							(font
+								(size 0.75 0.75)
+							)
+						)
+					)
+				)
+			)
+		)
+		(symbol "Shelf:SATA_C1"
+			(pin_names
+				(offset 0.45)
+			)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "C"
+				(at 0.0000 2.0000 0)
+				(effects
+					(font
+						(size 1.0 1.0)
+					)
+					(justify left)
+				)
+			)
+			(property "Value" "10uF"
+				(at 0.0000 4.0000 0)
+				(effects
+					(font
+						(size 1.0 1.0)
+					)
+					(justify left)
+				)
+			)
+			(symbol "SATA_C1_0_1"
+				(rectangle
+					(start -12.7 0)
+					(end 12.7 -5.5400)
+					(stroke
+						(width 0.2)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+			)
+			(symbol "SATA_C1_1_1"
+				(pin passive line
+					(at -15.2400 -2.5400 0)
+					(length 2.54)
+					(name "SLOT_3V3"
+						(effects
+							(font
+								(size 0.8 0.8)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 0.75 0.75)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 15.2400 -2.5400 180)
+					(length 2.54)
+					(name "GND"
+						(effects
+							(font
+								(size 0.8 0.8)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 0.75 0.75)
+							)
+						)
+					)
+				)
+			)
+		)
+		(symbol "Shelf:SATA_C2"
+			(pin_names
+				(offset 0.45)
+			)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "C"
+				(at 0.0000 2.0000 0)
+				(effects
+					(font
+						(size 1.0 1.0)
+					)
+					(justify left)
+				)
+			)
+			(property "Value" "100nF"
+				(at 0.0000 4.0000 0)
+				(effects
+					(font
+						(size 1.0 1.0)
+					)
+					(justify left)
+				)
+			)
+			(symbol "SATA_C2_0_1"
+				(rectangle
+					(start -12.7 0)
+					(end 12.7 -5.5400)
+					(stroke
+						(width 0.2)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+			)
+			(symbol "SATA_C2_1_1"
+				(pin passive line
+					(at -15.2400 -2.5400 0)
+					(length 2.54)
+					(name "SLOT_3V3"
+						(effects
+							(font
+								(size 0.8 0.8)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 0.75 0.75)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 15.2400 -2.5400 180)
+					(length 2.54)
+					(name "GND"
+						(effects
+							(font
+								(size 0.8 0.8)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 0.75 0.75)
+							)
+						)
+					)
+				)
+			)
+		)
+		(symbol "Shelf:SATA_H5"
+			(pin_names
+				(offset 0.45)
+			)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "H"
+				(at 0.0000 2.0000 0)
+				(effects
+					(font
+						(size 1.0 1.0)
+					)
+					(justify left)
+				)
+			)
+			(property "Value" "M2 module retention"
+				(at 0.0000 4.0000 0)
+				(effects
+					(font
+						(size 1.0 1.0)
+					)
+					(justify left)
+				)
+			)
+			(symbol "SATA_H5_0_1"
+				(rectangle
+					(start -12.7 0)
+					(end 12.7 -3.0000)
+					(stroke
+						(width 0.2)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+			)
+			(symbol "SATA_H5_1_1")
+		)
+		(symbol "Shelf:SATA_R1"
+			(pin_names
+				(offset 0.45)
+			)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "R"
+				(at 0.0000 2.0000 0)
+				(effects
+					(font
+						(size 1.0 1.0)
+					)
+					(justify left)
+				)
+			)
+			(property "Value" "10k"
+				(at 0.0000 4.0000 0)
+				(effects
+					(font
+						(size 1.0 1.0)
+					)
+					(justify left)
+				)
+			)
+			(symbol "SATA_R1_0_1"
+				(rectangle
+					(start -12.7 0)
+					(end 12.7 -5.5400)
+					(stroke
+						(width 0.2)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+			)
+			(symbol "SATA_R1_1_1"
+				(pin passive line
+					(at -15.2400 -2.5400 0)
+					(length 2.54)
+					(name "CLKREQ"
+						(effects
+							(font
+								(size 0.8 0.8)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 0.75 0.75)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 15.2400 -2.5400 180)
+					(length 2.54)
+					(name "SLOT_3V3"
+						(effects
+							(font
+								(size 0.8 0.8)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 0.75 0.75)
+							)
+						)
+					)
+				)
+			)
+		)
+		(symbol "Shelf:SATA_H1"
+			(pin_names
+				(offset 0.45)
+			)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "H"
+				(at 0.0000 2.0000 0)
+				(effects
+					(font
+						(size 1.0 1.0)
+					)
+					(justify left)
+				)
+			)
+			(property "Value" "M3 clearance"
+				(at 0.0000 4.0000 0)
+				(effects
+					(font
+						(size 1.0 1.0)
+					)
+					(justify left)
+				)
+			)
+			(symbol "SATA_H1_0_1"
+				(rectangle
+					(start -12.7 0)
+					(end 12.7 -3.0000)
+					(stroke
+						(width 0.2)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+			)
+			(symbol "SATA_H1_1_1")
+		)
+		(symbol "Shelf:SATA_H2"
+			(pin_names
+				(offset 0.45)
+			)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "H"
+				(at 0.0000 2.0000 0)
+				(effects
+					(font
+						(size 1.0 1.0)
+					)
+					(justify left)
+				)
+			)
+			(property "Value" "M3 clearance"
+				(at 0.0000 4.0000 0)
+				(effects
+					(font
+						(size 1.0 1.0)
+					)
+					(justify left)
+				)
+			)
+			(symbol "SATA_H2_0_1"
+				(rectangle
+					(start -12.7 0)
+					(end 12.7 -3.0000)
+					(stroke
+						(width 0.2)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+			)
+			(symbol "SATA_H2_1_1")
+		)
+		(symbol "Shelf:SATA_H3"
+			(pin_names
+				(offset 0.45)
+			)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "H"
+				(at 0.0000 2.0000 0)
+				(effects
+					(font
+						(size 1.0 1.0)
+					)
+					(justify left)
+				)
+			)
+			(property "Value" "M3 clearance"
+				(at 0.0000 4.0000 0)
+				(effects
+					(font
+						(size 1.0 1.0)
+					)
+					(justify left)
+				)
+			)
+			(symbol "SATA_H3_0_1"
+				(rectangle
+					(start -12.7 0)
+					(end 12.7 -3.0000)
+					(stroke
+						(width 0.2)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+			)
+			(symbol "SATA_H3_1_1")
+		)
+		(symbol "Shelf:SATA_H4"
+			(pin_names
+				(offset 0.45)
+			)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "H"
+				(at 0.0000 2.0000 0)
+				(effects
+					(font
+						(size 1.0 1.0)
+					)
+					(justify left)
+				)
+			)
+			(property "Value" "M3 clearance"
+				(at 0.0000 4.0000 0)
+				(effects
+					(font
+						(size 1.0 1.0)
+					)
+					(justify left)
+				)
+			)
+			(symbol "SATA_H4_0_1"
+				(rectangle
+					(start -12.7 0)
+					(end 12.7 -3.0000)
+					(stroke
+						(width 0.2)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+			)
+			(symbol "SATA_H4_1_1")
+		)
+		(symbol "Shelf:SATA_J3"
+			(pin_names
+				(offset 0.45)
+			)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "J"
+				(at 0.0000 2.0000 0)
+				(effects
+					(font
+						(size 1.0 1.0)
+					)
+					(justify left)
+				)
+			)
+			(property "Value" "MKDS 1,5/2-5,08"
+				(at 0.0000 4.0000 0)
+				(effects
+					(font
+						(size 1.0 1.0)
+					)
+					(justify left)
+				)
+			)
+			(symbol "SATA_J3_0_1"
+				(rectangle
+					(start -12.7 0)
+					(end 12.7 -5.5400)
+					(stroke
+						(width 0.2)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+			)
+			(symbol "SATA_J3_1_1"
+				(pin passive line
+					(at -15.2400 -2.5400 0)
+					(length 2.54)
+					(name "SHELF_5V"
+						(effects
+							(font
+								(size 0.8 0.8)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 0.75 0.75)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 15.2400 -2.5400 180)
+					(length 2.54)
+					(name "GND"
+						(effects
+							(font
+								(size 0.8 0.8)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 0.75 0.75)
+							)
+						)
+					)
+				)
+			)
+		)
+		(symbol "Shelf:SATA_J4"
+			(pin_names
+				(offset 0.45)
+			)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "J"
+				(at 0.0000 2.0000 0)
+				(effects
+					(font
+						(size 1.0 1.0)
+					)
+					(justify left)
+				)
+			)
+			(property "Value" "43650-0215"
+				(at 0.0000 4.0000 0)
+				(effects
+					(font
+						(size 1.0 1.0)
+					)
+					(justify left)
+				)
+			)
+			(symbol "SATA_J4_0_1"
+				(rectangle
+					(start -12.7 0)
+					(end 12.7 -5.5400)
+					(stroke
+						(width 0.2)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+			)
+			(symbol "SATA_J4_1_1"
+				(pin passive line
+					(at -15.2400 -2.5400 0)
+					(length 2.54)
+					(name "DRIVE1_5V"
+						(effects
+							(font
+								(size 0.8 0.8)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 0.75 0.75)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 15.2400 -2.5400 180)
+					(length 2.54)
+					(name "GND"
+						(effects
+							(font
+								(size 0.8 0.8)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 0.75 0.75)
+							)
+						)
+					)
+				)
+			)
+		)
+		(symbol "Shelf:SATA_J5"
+			(pin_names
+				(offset 0.45)
+			)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "J"
+				(at 0.0000 2.0000 0)
+				(effects
+					(font
+						(size 1.0 1.0)
+					)
+					(justify left)
+				)
+			)
+			(property "Value" "43650-0215"
+				(at 0.0000 4.0000 0)
+				(effects
+					(font
+						(size 1.0 1.0)
+					)
+					(justify left)
+				)
+			)
+			(symbol "SATA_J5_0_1"
+				(rectangle
+					(start -12.7 0)
+					(end 12.7 -5.5400)
+					(stroke
+						(width 0.2)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+			)
+			(symbol "SATA_J5_1_1"
+				(pin passive line
+					(at -15.2400 -2.5400 0)
+					(length 2.54)
+					(name "DRIVE2_5V"
+						(effects
+							(font
+								(size 0.8 0.8)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 0.75 0.75)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 15.2400 -2.5400 180)
+					(length 2.54)
+					(name "GND"
+						(effects
+							(font
+								(size 0.8 0.8)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 0.75 0.75)
+							)
+						)
+					)
+				)
+			)
+		)
+		(symbol "Shelf:SATA_J6"
+			(pin_names
+				(offset 0.45)
+			)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "J"
+				(at 0.0000 2.0000 0)
+				(effects
+					(font
+						(size 1.0 1.0)
+					)
+					(justify left)
+				)
+			)
+			(property "Value" "43650-0215"
+				(at 0.0000 4.0000 0)
+				(effects
+					(font
+						(size 1.0 1.0)
+					)
+					(justify left)
+				)
+			)
+			(symbol "SATA_J6_0_1"
+				(rectangle
+					(start -12.7 0)
+					(end 12.7 -5.5400)
+					(stroke
+						(width 0.2)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+			)
+			(symbol "SATA_J6_1_1"
+				(pin passive line
+					(at -15.2400 -2.5400 0)
+					(length 2.54)
+					(name "DRIVE3_5V"
+						(effects
+							(font
+								(size 0.8 0.8)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 0.75 0.75)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 15.2400 -2.5400 180)
+					(length 2.54)
+					(name "GND"
+						(effects
+							(font
+								(size 0.8 0.8)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 0.75 0.75)
+							)
+						)
+					)
+				)
+			)
+		)
+		(symbol "Shelf:SATA_J7"
+			(pin_names
+				(offset 0.45)
+			)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "J"
+				(at 0.0000 2.0000 0)
+				(effects
+					(font
+						(size 1.0 1.0)
+					)
+					(justify left)
+				)
+			)
+			(property "Value" "43650-0215"
+				(at 0.0000 4.0000 0)
+				(effects
+					(font
+						(size 1.0 1.0)
+					)
+					(justify left)
+				)
+			)
+			(symbol "SATA_J7_0_1"
+				(rectangle
+					(start -12.7 0)
+					(end 12.7 -5.5400)
+					(stroke
+						(width 0.2)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+			)
+			(symbol "SATA_J7_1_1"
+				(pin passive line
+					(at -15.2400 -2.5400 0)
+					(length 2.54)
+					(name "DRIVE4_5V"
+						(effects
+							(font
+								(size 0.8 0.8)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 0.75 0.75)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 15.2400 -2.5400 180)
+					(length 2.54)
+					(name "GND"
+						(effects
+							(font
+								(size 0.8 0.8)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 0.75 0.75)
+							)
+						)
+					)
+				)
+			)
+		)
+		(symbol "Shelf:SATA_F1"
+			(pin_names
+				(offset 0.45)
+			)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "F"
+				(at 0.0000 2.0000 0)
+				(effects
+					(font
+						(size 1.0 1.0)
+					)
+					(justify left)
+				)
+			)
+			(property "Value" "2A 0466002.NR"
+				(at 0.0000 4.0000 0)
+				(effects
+					(font
+						(size 1.0 1.0)
+					)
+					(justify left)
+				)
+			)
+			(symbol "SATA_F1_0_1"
+				(rectangle
+					(start -12.7 0)
+					(end 12.7 -5.5400)
+					(stroke
+						(width 0.2)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+			)
+			(symbol "SATA_F1_1_1"
+				(pin passive line
+					(at -15.2400 -2.5400 0)
+					(length 2.54)
+					(name "SHELF_5V"
+						(effects
+							(font
+								(size 0.8 0.8)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 0.75 0.75)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 15.2400 -2.5400 180)
+					(length 2.54)
+					(name "DRIVE1_5V"
+						(effects
+							(font
+								(size 0.8 0.8)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 0.75 0.75)
+							)
+						)
+					)
+				)
+			)
+		)
+		(symbol "Shelf:SATA_F2"
+			(pin_names
+				(offset 0.45)
+			)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "F"
+				(at 0.0000 2.0000 0)
+				(effects
+					(font
+						(size 1.0 1.0)
+					)
+					(justify left)
+				)
+			)
+			(property "Value" "2A 0466002.NR"
+				(at 0.0000 4.0000 0)
+				(effects
+					(font
+						(size 1.0 1.0)
+					)
+					(justify left)
+				)
+			)
+			(symbol "SATA_F2_0_1"
+				(rectangle
+					(start -12.7 0)
+					(end 12.7 -5.5400)
+					(stroke
+						(width 0.2)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+			)
+			(symbol "SATA_F2_1_1"
+				(pin passive line
+					(at -15.2400 -2.5400 0)
+					(length 2.54)
+					(name "SHELF_5V"
+						(effects
+							(font
+								(size 0.8 0.8)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 0.75 0.75)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 15.2400 -2.5400 180)
+					(length 2.54)
+					(name "DRIVE2_5V"
+						(effects
+							(font
+								(size 0.8 0.8)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 0.75 0.75)
+							)
+						)
+					)
+				)
+			)
+		)
+		(symbol "Shelf:SATA_F3"
+			(pin_names
+				(offset 0.45)
+			)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "F"
+				(at 0.0000 2.0000 0)
+				(effects
+					(font
+						(size 1.0 1.0)
+					)
+					(justify left)
+				)
+			)
+			(property "Value" "2A 0466002.NR"
+				(at 0.0000 4.0000 0)
+				(effects
+					(font
+						(size 1.0 1.0)
+					)
+					(justify left)
+				)
+			)
+			(symbol "SATA_F3_0_1"
+				(rectangle
+					(start -12.7 0)
+					(end 12.7 -5.5400)
+					(stroke
+						(width 0.2)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+			)
+			(symbol "SATA_F3_1_1"
+				(pin passive line
+					(at -15.2400 -2.5400 0)
+					(length 2.54)
+					(name "SHELF_5V"
+						(effects
+							(font
+								(size 0.8 0.8)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 0.75 0.75)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 15.2400 -2.5400 180)
+					(length 2.54)
+					(name "DRIVE3_5V"
+						(effects
+							(font
+								(size 0.8 0.8)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 0.75 0.75)
+							)
+						)
+					)
+				)
+			)
+		)
+		(symbol "Shelf:SATA_F4"
+			(pin_names
+				(offset 0.45)
+			)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "F"
+				(at 0.0000 2.0000 0)
+				(effects
+					(font
+						(size 1.0 1.0)
+					)
+					(justify left)
+				)
+			)
+			(property "Value" "2A 0466002.NR"
+				(at 0.0000 4.0000 0)
+				(effects
+					(font
+						(size 1.0 1.0)
+					)
+					(justify left)
+				)
+			)
+			(symbol "SATA_F4_0_1"
+				(rectangle
+					(start -12.7 0)
+					(end 12.7 -5.5400)
+					(stroke
+						(width 0.2)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+			)
+			(symbol "SATA_F4_1_1"
+				(pin passive line
+					(at -15.2400 -2.5400 0)
+					(length 2.54)
+					(name "SHELF_5V"
+						(effects
+							(font
+								(size 0.8 0.8)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 0.75 0.75)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 15.2400 -2.5400 180)
+					(length 2.54)
+					(name "DRIVE4_5V"
+						(effects
+							(font
+								(size 0.8 0.8)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 0.75 0.75)
+							)
+						)
+					)
+				)
+			)
+		)
+	)
+	(text "Host interface"
+		(at 18.0000 20.0000 0)
+		(effects
+			(font
+				(size 3 3)
+			)
+			(justify left bottom)
+		)
+		(uuid 185dcec1-53a1-5b4a-a920-d6ff71bc9df4)
+	)
+	(wire
+		(pts
+			(xy 48.2600 38.1000)
+			(xy 44.4500 38.1000)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid 8c1e831d-2e55-5294-a282-8c99ef43b895)
+	)
+	(global_label "PRSNT"
+		(shape passive)
+		(at 44.4500 38.1000 180)
+		(effects
+			(font
+				(size 0.8 0.8)
+			)
+			(justify right bottom)
+		)
+		(uuid 710b7865-da83-5a2e-ac5f-ea38075b02f0)
+	)
+	(no_connect
+		(at 48.2600 40.6400)
+		(uuid e06e69c8-ecdc-506a-8c83-6b13d8189d09)
+	)
+	(no_connect
+		(at 48.2600 43.1800)
+		(uuid 62d9fc28-488f-50e7-bf20-6141ac8e93c9)
+	)
+	(wire
+		(pts
+			(xy 48.2600 45.7200)
+			(xy 44.4500 45.7200)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid ab1f545d-ee63-5fdf-987e-9d230146d284)
+	)
+	(global_label "GND"
+		(shape passive)
+		(at 44.4500 45.7200 180)
+		(effects
+			(font
+				(size 0.8 0.8)
+			)
+			(justify right bottom)
+		)
+		(uuid 4e2f4a34-d344-5bf3-8b1e-245c812a19ad)
+	)
+	(no_connect
+		(at 48.2600 48.2600)
+		(uuid 939eaeb9-b0d9-522a-bf9d-3f397d833d18)
+	)
+	(no_connect
+		(at 48.2600 50.8000)
+		(uuid 03e43d9e-8e50-5e7b-8c79-be36e62be68c)
+	)
+	(no_connect
+		(at 48.2600 53.3400)
+		(uuid 0eac12ff-0c0b-5292-b7c9-6a234ec66b10)
+	)
+	(no_connect
+		(at 48.2600 55.8800)
+		(uuid 91afbefe-ea30-53be-b204-481f2f5b2e78)
+	)
+	(wire
+		(pts
+			(xy 48.2600 58.4200)
+			(xy 44.4500 58.4200)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid 04515940-e5b8-56d1-8077-8382ba0867a8)
+	)
+	(global_label "SLOT_3V3"
+		(shape passive)
+		(at 44.4500 58.4200 180)
+		(effects
+			(font
+				(size 0.8 0.8)
+			)
+			(justify right bottom)
+		)
+		(uuid bce43af1-9a3d-52dc-9688-89ebcce8ef6d)
+	)
+	(no_connect
+		(at 48.2600 60.9600)
+		(uuid 02908027-37ee-5634-88ef-774f654d4330)
+	)
+	(no_connect
+		(at 48.2600 63.5000)
+		(uuid b05b7362-babc-5bd9-876f-28ee5d56fd2e)
+	)
+	(no_connect
+		(at 48.2600 66.0400)
+		(uuid 5b464e0a-f200-5e91-8bb9-590a738665ef)
+	)
+	(wire
+		(pts
+			(xy 48.2600 68.5800)
+			(xy 44.4500 68.5800)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid d471e22f-6d7c-5620-9ab5-3f276cdc7d97)
+	)
+	(global_label "GND"
+		(shape passive)
+		(at 44.4500 68.5800 180)
+		(effects
+			(font
+				(size 0.8 0.8)
+			)
+			(justify right bottom)
+		)
+		(uuid 0d089e5b-ad62-5cd3-a4fc-a1f46b7bfc55)
+	)
+	(no_connect
+		(at 48.2600 71.1200)
+		(uuid 93dbb363-980f-5f0c-8cc9-1df1f67de63b)
+	)
+	(no_connect
+		(at 48.2600 73.6600)
+		(uuid b60a9139-daa2-5ca4-892a-7e44e6b2b016)
+	)
+	(wire
+		(pts
+			(xy 48.2600 76.2000)
+			(xy 44.4500 76.2000)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid 1175f0c5-b6a6-5ef0-9577-3ca2384362bd)
+	)
+	(global_label "GND"
+		(shape passive)
+		(at 44.4500 76.2000 180)
+		(effects
+			(font
+				(size 0.8 0.8)
+			)
+			(justify right bottom)
+		)
+		(uuid b6c2a5f7-1a4c-57f2-8310-0a61201e3c9e)
+	)
+	(wire
+		(pts
+			(xy 48.2600 78.7400)
+			(xy 44.4500 78.7400)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid 8997b501-1c3a-5f25-b69d-a192c363128c)
+	)
+	(global_label "SLOT_3V3"
+		(shape passive)
+		(at 44.4500 78.7400 180)
+		(effects
+			(font
+				(size 0.8 0.8)
+			)
+			(justify right bottom)
+		)
+		(uuid 56cdad3e-4c60-5e23-b6fe-efe8ec4e8ce0)
+	)
+	(no_connect
+		(at 48.2600 81.2800)
+		(uuid 0293339f-1fc4-503c-be48-a2ab600bf997)
+	)
+	(wire
+		(pts
+			(xy 78.7400 38.1000)
+			(xy 82.5500 38.1000)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid 77d7bf29-a160-5253-9e11-d910fec8c950)
+	)
+	(global_label "SLOT_3V3"
+		(shape passive)
+		(at 82.5500 38.1000 0)
+		(effects
+			(font
+				(size 0.8 0.8)
+			)
+			(justify left bottom)
+		)
+		(uuid 02e6dd8b-f29d-5ac5-83a2-afb3d5f6d090)
+	)
+	(wire
+		(pts
+			(xy 78.7400 40.6400)
+			(xy 82.5500 40.6400)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid 3279b4df-f835-5318-94e6-8ad2277e3a8e)
+	)
+	(global_label "PERST"
+		(shape passive)
+		(at 82.5500 40.6400 0)
+		(effects
+			(font
+				(size 0.8 0.8)
+			)
+			(justify left bottom)
+		)
+		(uuid ce3754b5-adef-509e-a78b-7cb848afb089)
+	)
+	(wire
+		(pts
+			(xy 78.7400 43.1800)
+			(xy 82.5500 43.1800)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid 7f54fe4d-d737-58cd-ac3a-8841cc79c00a)
+	)
+	(global_label "GND"
+		(shape passive)
+		(at 82.5500 43.1800 0)
+		(effects
+			(font
+				(size 0.8 0.8)
+			)
+			(justify left bottom)
+		)
+		(uuid 5d330864-b251-51ff-a5ba-e3c895de5713)
+	)
+	(wire
+		(pts
+			(xy 78.7400 45.7200)
+			(xy 82.5500 45.7200)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid 20f72a44-2163-59f6-a115-60f76f2342e5)
+	)
+	(global_label "CLK_P"
+		(shape passive)
+		(at 82.5500 45.7200 0)
+		(effects
+			(font
+				(size 0.8 0.8)
+			)
+			(justify left bottom)
+		)
+		(uuid d6c9b9f3-6e64-5fec-8514-9607cd683808)
+	)
+	(wire
+		(pts
+			(xy 78.7400 48.2600)
+			(xy 82.5500 48.2600)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid 85735c85-9ddb-5d7d-ba3d-97f4fd44692e)
+	)
+	(global_label "CLK_N"
+		(shape passive)
+		(at 82.5500 48.2600 0)
+		(effects
+			(font
+				(size 0.8 0.8)
+			)
+			(justify left bottom)
+		)
+		(uuid 58fd8c51-ba86-59f1-bea8-604c9e85de4a)
+	)
+	(wire
+		(pts
+			(xy 78.7400 50.8000)
+			(xy 82.5500 50.8000)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid fd1d7896-28c4-59da-a6c5-301ce4f7b13c)
+	)
+	(global_label "GND"
+		(shape passive)
+		(at 82.5500 50.8000 0)
+		(effects
+			(font
+				(size 0.8 0.8)
+			)
+			(justify left bottom)
+		)
+		(uuid c723d27f-2444-5791-82bd-7f6a87632bd7)
+	)
+	(wire
+		(pts
+			(xy 78.7400 53.3400)
+			(xy 82.5500 53.3400)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid 66621af7-0d78-5b7e-ad89-f7cd5d7d7adb)
+	)
+	(global_label "DEV_TX_P"
+		(shape passive)
+		(at 82.5500 53.3400 0)
+		(effects
+			(font
+				(size 0.8 0.8)
+			)
+			(justify left bottom)
+		)
+		(uuid fb6e961f-860b-5f78-a5c6-f71ad1970718)
+	)
+	(wire
+		(pts
+			(xy 78.7400 55.8800)
+			(xy 82.5500 55.8800)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid 5473ef36-edc9-5836-af30-b2574ddb290a)
+	)
+	(global_label "DEV_TX_N"
+		(shape passive)
+		(at 82.5500 55.8800 0)
+		(effects
+			(font
+				(size 0.8 0.8)
+			)
+			(justify left bottom)
+		)
+		(uuid 44ea3045-331a-511a-8b97-206b60e75807)
+	)
+	(wire
+		(pts
+			(xy 78.7400 58.4200)
+			(xy 82.5500 58.4200)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid e920de84-036a-5620-b475-6562386e4652)
+	)
+	(global_label "GND"
+		(shape passive)
+		(at 82.5500 58.4200 0)
+		(effects
+			(font
+				(size 0.8 0.8)
+			)
+			(justify left bottom)
+		)
+		(uuid a027fb6f-50d9-5b8f-8e84-b34f0abb2916)
+	)
+	(no_connect
+		(at 78.7400 60.9600)
+		(uuid f24a6190-db95-58e0-9c08-1ff46936e9cc)
+	)
+	(no_connect
+		(at 78.7400 63.5000)
+		(uuid cff3ea66-32a3-5e65-8f5c-51ab1e8c25da)
+	)
+	(no_connect
+		(at 78.7400 66.0400)
+		(uuid c11dca6c-3700-5ef8-bd39-d3a09ca5d327)
+	)
+	(wire
+		(pts
+			(xy 78.7400 68.5800)
+			(xy 82.5500 68.5800)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid 930b4944-f738-5b15-8093-723d32404263)
+	)
+	(global_label "GND"
+		(shape passive)
+		(at 82.5500 68.5800 0)
+		(effects
+			(font
+				(size 0.8 0.8)
+			)
+			(justify left bottom)
+		)
+		(uuid 0674a73b-b576-5355-88e4-bd43cdc36fcc)
+	)
+	(wire
+		(pts
+			(xy 78.7400 71.1200)
+			(xy 82.5500 71.1200)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid d6a9905a-7a3e-5ceb-a20a-94a31ddef9dc)
+	)
+	(global_label "HOST_TX_P"
+		(shape passive)
+		(at 82.5500 71.1200 0)
+		(effects
+			(font
+				(size 0.8 0.8)
+			)
+			(justify left bottom)
+		)
+		(uuid b73444ef-0b19-5ee0-9879-d8ac069929b2)
+	)
+	(wire
+		(pts
+			(xy 78.7400 73.6600)
+			(xy 82.5500 73.6600)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid d8cb6fc0-f0be-52f7-974c-97901909f614)
+	)
+	(global_label "HOST_TX_N"
+		(shape passive)
+		(at 82.5500 73.6600 0)
+		(effects
+			(font
+				(size 0.8 0.8)
+			)
+			(justify left bottom)
+		)
+		(uuid 3aab4b52-defe-5698-b709-e3a43e99aa29)
+	)
+	(wire
+		(pts
+			(xy 78.7400 76.2000)
+			(xy 82.5500 76.2000)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid 4609af5b-ddfc-5065-b657-c2ceb768ea61)
+	)
+	(global_label "GND"
+		(shape passive)
+		(at 82.5500 76.2000 0)
+		(effects
+			(font
+				(size 0.8 0.8)
+			)
+			(justify left bottom)
+		)
+		(uuid d6a84dd7-8065-5f21-82ad-9a1306ab0f10)
+	)
+	(wire
+		(pts
+			(xy 78.7400 78.7400)
+			(xy 82.5500 78.7400)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid 71b131e9-dfd5-52cc-897c-e9b56f595789)
+	)
+	(global_label "PRSNT"
+		(shape passive)
+		(at 82.5500 78.7400 0)
+		(effects
+			(font
+				(size 0.8 0.8)
+			)
+			(justify left bottom)
+		)
+		(uuid d155cb5a-46a9-5b56-840d-2df13fb6b7ae)
+	)
+	(wire
+		(pts
+			(xy 78.7400 81.2800)
+			(xy 82.5500 81.2800)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid df0b231d-e8cc-5c54-bf23-6f788c977f70)
+	)
+	(global_label "GND"
+		(shape passive)
+		(at 82.5500 81.2800 0)
+		(effects
+			(font
+				(size 0.8 0.8)
+			)
+			(justify left bottom)
+		)
+		(uuid bd74bee4-c914-5ec1-ae6b-811d72494b1a)
+	)
+	(symbol
+		(lib_id "Shelf:SATA_J1")
+		(at 63.5000 35.5600 0)
+		(unit 1)
+		(in_bom no)
+		(on_board yes)
+		(uuid 33e35143-cb2c-563e-b206-3d374a53ae9a)
+		(property "Reference" "J1"
+			(at 50.5000 31.5600 0)
+			(effects
+				(font
+					(size 1.0 1.0)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "PCIe x1 shelf uplink"
+			(at 50.5000 33.7600 0)
+			(effects
+				(font
+					(size 1.0 1.0)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Local:BUS_PCIexpress_x1"
+			(at 63.5000 35.5600 0)
+			(effects
+				(font
+					(size 1.0 1.0)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+		(instances
+			(project "SATA"
+				(path "/c3a5412f-e25f-5585-8cf7-0365a51347a8"
+					(reference "J1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(text "Controller module"
+		(at 568.0000 20.0000 0)
+		(effects
+			(font
+				(size 3 3)
+			)
+			(justify left bottom)
+		)
+		(uuid 40346c3e-65cb-5a83-a7b3-6a3eb388beaf)
+	)
+	(wire
+		(pts
+			(xy 598.1700 38.1000)
+			(xy 594.3600 38.1000)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid 881176f0-5956-5cb0-a776-e985d4df3e64)
+	)
+	(global_label "GND"
+		(shape passive)
+		(at 594.3600 38.1000 180)
+		(effects
+			(font
+				(size 0.8 0.8)
+			)
+			(justify right bottom)
+		)
+		(uuid 0be4c95b-5392-5d03-bce3-c810633243ce)
+	)
+	(wire
+		(pts
+			(xy 598.1700 40.6400)
+			(xy 594.3600 40.6400)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid 3cb549ca-f441-54b1-ae33-ed8d9999a9e5)
+	)
+	(global_label "SLOT_3V3"
+		(shape passive)
+		(at 594.3600 40.6400 180)
+		(effects
+			(font
+				(size 0.8 0.8)
+			)
+			(justify right bottom)
+		)
+		(uuid dd664535-996f-532b-b9af-3a418b77bfe4)
+	)
+	(wire
+		(pts
+			(xy 598.1700 43.1800)
+			(xy 594.3600 43.1800)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid d9279c44-6b38-59f1-86cb-30533278129a)
+	)
+	(global_label "GND"
+		(shape passive)
+		(at 594.3600 43.1800 180)
+		(effects
+			(font
+				(size 0.8 0.8)
+			)
+			(justify right bottom)
+		)
+		(uuid 2bf610de-513b-576d-9006-702ff6e82e82)
+	)
+	(wire
+		(pts
+			(xy 598.1700 45.7200)
+			(xy 594.3600 45.7200)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid 8ff2a7df-5607-5386-b3fa-a5d920f970ad)
+	)
+	(global_label "SLOT_3V3"
+		(shape passive)
+		(at 594.3600 45.7200 180)
+		(effects
+			(font
+				(size 0.8 0.8)
+			)
+			(justify right bottom)
+		)
+		(uuid 228b905b-94fd-5d13-accc-e11db9ce6974)
+	)
+	(no_connect
+		(at 598.1700 48.2600)
+		(uuid 02b8b3a3-2800-5d16-882e-23b78a6941b9)
+	)
+	(no_connect
+		(at 598.1700 50.8000)
+		(uuid a4735c48-4e66-516e-9b16-50ff07e1c041)
+	)
+	(no_connect
+		(at 598.1700 53.3400)
+		(uuid 66140599-a8cc-55a7-933c-aa6bf3c7f2f4)
+	)
+	(no_connect
+		(at 598.1700 55.8800)
+		(uuid e7d5c641-c275-594c-b0bd-087fc6909987)
+	)
+	(wire
+		(pts
+			(xy 598.1700 58.4200)
+			(xy 594.3600 58.4200)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid 102f7f66-6525-5385-b381-a72c980a6421)
+	)
+	(global_label "GND"
+		(shape passive)
+		(at 594.3600 58.4200 180)
+		(effects
+			(font
+				(size 0.8 0.8)
+			)
+			(justify right bottom)
+		)
+		(uuid bf633448-be1e-5c2f-8837-12ddd402ca48)
+	)
+	(no_connect
+		(at 598.1700 60.9600)
+		(uuid 859b3446-dd48-56e9-a39a-49a0b5eedf0b)
+	)
+	(no_connect
+		(at 598.1700 63.5000)
+		(uuid 8a10df5a-a7d4-5b3a-aa7d-1271aabee71c)
+	)
+	(wire
+		(pts
+			(xy 598.1700 66.0400)
+			(xy 594.3600 66.0400)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid e408b311-1e2d-58e3-8083-afda8f1954b8)
+	)
+	(global_label "SLOT_3V3"
+		(shape passive)
+		(at 594.3600 66.0400 180)
+		(effects
+			(font
+				(size 0.8 0.8)
+			)
+			(justify right bottom)
+		)
+		(uuid ecc97125-9d22-5dd0-bbe7-5a289b2dde96)
+	)
+	(no_connect
+		(at 598.1700 68.5800)
+		(uuid 2b89576b-c12f-52f5-91b9-4a576aca51fd)
+	)
+	(wire
+		(pts
+			(xy 598.1700 71.1200)
+			(xy 594.3600 71.1200)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid 98d3c7b5-f53b-5709-a7dd-4dedb9835e8e)
+	)
+	(global_label "SLOT_3V3"
+		(shape passive)
+		(at 594.3600 71.1200 180)
+		(effects
+			(font
+				(size 0.8 0.8)
+			)
+			(justify right bottom)
+		)
+		(uuid ee34b420-dc38-5b4c-9533-db16cd08545e)
+	)
+	(wire
+		(pts
+			(xy 598.1700 73.6600)
+			(xy 594.3600 73.6600)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid 7ef9b813-c984-5aba-adf2-b2c89bb1d633)
+	)
+	(global_label "GND"
+		(shape passive)
+		(at 594.3600 73.6600 180)
+		(effects
+			(font
+				(size 0.8 0.8)
+			)
+			(justify right bottom)
+		)
+		(uuid ca9ad0e4-1b7f-5ea7-b982-b30e6514bef5)
+	)
+	(wire
+		(pts
+			(xy 598.1700 76.2000)
+			(xy 594.3600 76.2000)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid eeb31864-04b6-541e-b9b5-aafa48a5238d)
+	)
+	(global_label "SLOT_3V3"
+		(shape passive)
+		(at 594.3600 76.2000 180)
+		(effects
+			(font
+				(size 0.8 0.8)
+			)
+			(justify right bottom)
+		)
+		(uuid 4d469de2-cabf-5b69-b1d8-b5dd3e129957)
+	)
+	(no_connect
+		(at 598.1700 78.7400)
+		(uuid 0c94b37f-f64a-5050-b3ac-9875643b81d1)
+	)
+	(wire
+		(pts
+			(xy 598.1700 81.2800)
+			(xy 594.3600 81.2800)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid 53c8efd1-a9d6-58d1-b29d-fa70247d9d99)
+	)
+	(global_label "SLOT_3V3"
+		(shape passive)
+		(at 594.3600 81.2800 180)
+		(effects
+			(font
+				(size 0.8 0.8)
+			)
+			(justify right bottom)
+		)
+		(uuid a49086cf-a751-590e-8f9b-dfa4810b51ef)
+	)
+	(no_connect
+		(at 598.1700 83.8200)
+		(uuid 3d2e1e92-4d40-5249-aec9-df54ad7b4b55)
+	)
+	(no_connect
+		(at 598.1700 86.3600)
+		(uuid d1d226b4-5eb1-5db3-9cc2-28abd22877f4)
+	)
+	(wire
+		(pts
+			(xy 598.1700 88.9000)
+			(xy 594.3600 88.9000)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid d25f372c-8509-5969-ac1c-af7e08718805)
+	)
+	(global_label "GND"
+		(shape passive)
+		(at 594.3600 88.9000 180)
+		(effects
+			(font
+				(size 0.8 0.8)
+			)
+			(justify right bottom)
+		)
+		(uuid 7f2d9cf2-a92d-5b0a-9301-7b4bc90efc14)
+	)
+	(no_connect
+		(at 598.1700 91.4400)
+		(uuid e9b79835-bee1-5b18-8b68-386b1d9e14c5)
+	)
+	(no_connect
+		(at 598.1700 93.9800)
+		(uuid 1fdd21a9-d18f-5671-b126-ec01d7a5471f)
+	)
+	(no_connect
+		(at 598.1700 96.5200)
+		(uuid 88614207-4ebe-54d5-bf13-ca918879a0f5)
+	)
+	(no_connect
+		(at 598.1700 99.0600)
+		(uuid 9ff134e0-0a76-5ded-a01c-5d7ae10acba8)
+	)
+	(no_connect
+		(at 598.1700 101.6000)
+		(uuid 152461f4-eed6-5d67-8f70-ec8e02ea01d3)
+	)
+	(wire
+		(pts
+			(xy 598.1700 104.1400)
+			(xy 594.3600 104.1400)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid 75d97efc-b399-58fa-81f9-5b66cf97c8ff)
+	)
+	(global_label "GND"
+		(shape passive)
+		(at 594.3600 104.1400 180)
+		(effects
+			(font
+				(size 0.8 0.8)
+			)
+			(justify right bottom)
+		)
+		(uuid 48fe0ef6-025a-559a-a825-b7845c88234f)
+	)
+	(no_connect
+		(at 598.1700 106.6800)
+		(uuid 09256cc9-e998-5862-8fc8-a27b8bd81296)
+	)
+	(no_connect
+		(at 598.1700 109.2200)
+		(uuid b134856c-6af4-5e26-993e-e9f01db1a034)
+	)
+	(no_connect
+		(at 598.1700 111.7600)
+		(uuid f9987f8d-8deb-559b-bbef-ba4bf80f80b9)
+	)
+	(no_connect
+		(at 598.1700 114.3000)
+		(uuid 85cec53f-9e24-54fe-983a-c4845afd03c9)
+	)
+	(no_connect
+		(at 598.1700 116.8400)
+		(uuid 4f67cbd9-358f-5396-8b46-a3770d08a828)
+	)
+	(wire
+		(pts
+			(xy 598.1700 119.3800)
+			(xy 594.3600 119.3800)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid 8ad7c464-3432-5c98-99f0-8541e3d4ba63)
+	)
+	(global_label "GND"
+		(shape passive)
+		(at 594.3600 119.3800 180)
+		(effects
+			(font
+				(size 0.8 0.8)
+			)
+			(justify right bottom)
+		)
+		(uuid 73b2f137-dc44-5d79-9764-cb14a1e562d2)
+	)
+	(no_connect
+		(at 598.1700 121.9200)
+		(uuid 262c8234-79b4-5e7f-b8df-5806221b7a20)
+	)
+	(no_connect
+		(at 598.1700 124.4600)
+		(uuid 0f79a310-41b1-584b-ac67-e3e32b483d18)
+	)
+	(no_connect
+		(at 628.6500 38.1000)
+		(uuid 28bd38e0-157a-5b8e-b0c8-fdf1083bfa13)
+	)
+	(no_connect
+		(at 628.6500 40.6400)
+		(uuid 77f09345-3248-57ad-9310-d6f7abf3f97f)
+	)
+	(no_connect
+		(at 628.6500 43.1800)
+		(uuid 447eccef-c21b-545b-8a1b-61bab2afeaa5)
+	)
+	(wire
+		(pts
+			(xy 628.6500 45.7200)
+			(xy 632.4600 45.7200)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid f011e028-22e8-582e-b39d-434e6f1a4df9)
+	)
+	(global_label "GND"
+		(shape passive)
+		(at 632.4600 45.7200 0)
+		(effects
+			(font
+				(size 0.8 0.8)
+			)
+			(justify left bottom)
+		)
+		(uuid 20d18166-8a95-52bb-8f91-62c86944b9f3)
+	)
+	(no_connect
+		(at 628.6500 48.2600)
+		(uuid cbeb3e75-b15d-59b6-93a3-e5398e63a946)
+	)
+	(wire
+		(pts
+			(xy 628.6500 50.8000)
+			(xy 632.4600 50.8000)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid 17a873a8-35ed-531c-8087-4646e85e6018)
+	)
+	(global_label "DEV_TX_N"
+		(shape passive)
+		(at 632.4600 50.8000 0)
+		(effects
+			(font
+				(size 0.8 0.8)
+			)
+			(justify left bottom)
+		)
+		(uuid dca66e08-bd4f-5f2d-811b-e3228598c204)
+	)
+	(no_connect
+		(at 628.6500 53.3400)
+		(uuid 27265e7e-fc6d-5874-b549-687f4bd3300e)
+	)
+	(wire
+		(pts
+			(xy 628.6500 55.8800)
+			(xy 632.4600 55.8800)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid 8c457340-d872-5ee0-a221-a4c0f22571bd)
+	)
+	(global_label "DEV_TX_P"
+		(shape passive)
+		(at 632.4600 55.8800 0)
+		(effects
+			(font
+				(size 0.8 0.8)
+			)
+			(justify left bottom)
+		)
+		(uuid 6768e78a-6d54-583a-b477-4d68763b33b6)
+	)
+	(no_connect
+		(at 628.6500 58.4200)
+		(uuid 0c21740a-0e4a-5f62-8ae4-60062f17f953)
+	)
+	(wire
+		(pts
+			(xy 628.6500 60.9600)
+			(xy 632.4600 60.9600)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid a49c11ff-9f8f-5dfd-a0d9-281619595505)
+	)
+	(global_label "GND"
+		(shape passive)
+		(at 632.4600 60.9600 0)
+		(effects
+			(font
+				(size 0.8 0.8)
+			)
+			(justify left bottom)
+		)
+		(uuid 6d347ac0-c14c-5ff4-b009-c277341895f8)
+	)
+	(no_connect
+		(at 628.6500 63.5000)
+		(uuid 10346be1-5828-5a7a-bceb-3e84275df4f6)
+	)
+	(wire
+		(pts
+			(xy 628.6500 66.0400)
+			(xy 632.4600 66.0400)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid d431d0ae-616d-5cb6-be0b-6f0c31832636)
+	)
+	(global_label "HOST_TX_N"
+		(shape passive)
+		(at 632.4600 66.0400 0)
+		(effects
+			(font
+				(size 0.8 0.8)
+			)
+			(justify left bottom)
+		)
+		(uuid 02e69625-fcea-520f-8984-63cd780effec)
+	)
+	(no_connect
+		(at 628.6500 68.5800)
+		(uuid 3089ed6b-cec9-5c41-a7a4-cea882f67f70)
+	)
+	(wire
+		(pts
+			(xy 628.6500 71.1200)
+			(xy 632.4600 71.1200)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid df1afdbc-80b5-5e33-aa7e-e8b9510ac5b7)
+	)
+	(global_label "HOST_TX_P"
+		(shape passive)
+		(at 632.4600 71.1200 0)
+		(effects
+			(font
+				(size 0.8 0.8)
+			)
+			(justify left bottom)
+		)
+		(uuid c7f106b2-0a51-5be3-8d58-d3a35008632e)
+	)
+	(wire
+		(pts
+			(xy 628.6500 73.6600)
+			(xy 632.4600 73.6600)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid f607d909-f440-51f7-8a8c-9976d7429afe)
+	)
+	(global_label "PERST"
+		(shape passive)
+		(at 632.4600 73.6600 0)
+		(effects
+			(font
+				(size 0.8 0.8)
+			)
+			(justify left bottom)
+		)
+		(uuid d7af1e17-f7a0-5e8b-9838-486e367b8c75)
+	)
+	(wire
+		(pts
+			(xy 628.6500 76.2000)
+			(xy 632.4600 76.2000)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid be41a583-b513-590a-b356-6cafe398940b)
+	)
+	(global_label "GND"
+		(shape passive)
+		(at 632.4600 76.2000 0)
+		(effects
+			(font
+				(size 0.8 0.8)
+			)
+			(justify left bottom)
+		)
+		(uuid 7429d5fe-5601-5133-843e-df3830d2226f)
+	)
+	(wire
+		(pts
+			(xy 628.6500 78.7400)
+			(xy 632.4600 78.7400)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid c948cb03-9a0e-5523-86df-49ace9ba2778)
+	)
+	(global_label "CLKREQ"
+		(shape passive)
+		(at 632.4600 78.7400 0)
+		(effects
+			(font
+				(size 0.8 0.8)
+			)
+			(justify left bottom)
+		)
+		(uuid 5c5330b2-19ae-5a2f-9939-be7443f2b4ce)
+	)
+	(wire
+		(pts
+			(xy 628.6500 81.2800)
+			(xy 632.4600 81.2800)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid 6dae4771-8fe1-5d13-8571-fa3ce2985c7f)
+	)
+	(global_label "CLK_N"
+		(shape passive)
+		(at 632.4600 81.2800 0)
+		(effects
+			(font
+				(size 0.8 0.8)
+			)
+			(justify left bottom)
+		)
+		(uuid 5ccae9fc-0105-53da-bbac-f1c6679454a1)
+	)
+	(no_connect
+		(at 628.6500 83.8200)
+		(uuid b0f6819c-468d-56a1-af8a-72ea2d15ea56)
+	)
+	(wire
+		(pts
+			(xy 628.6500 86.3600)
+			(xy 632.4600 86.3600)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid 1f97fe2a-3a8e-510f-851c-c4e4271e003a)
+	)
+	(global_label "CLK_P"
+		(shape passive)
+		(at 632.4600 86.3600 0)
+		(effects
+			(font
+				(size 0.8 0.8)
+			)
+			(justify left bottom)
+		)
+		(uuid 4fd8036c-ff71-5492-a14c-fee5d9c27b05)
+	)
+	(no_connect
+		(at 628.6500 88.9000)
+		(uuid b537da6b-9226-559b-99c3-1fa1a1218395)
+	)
+	(wire
+		(pts
+			(xy 628.6500 91.4400)
+			(xy 632.4600 91.4400)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid 6c6d3c56-86eb-5cc7-ab74-19fadbe220cf)
+	)
+	(global_label "GND"
+		(shape passive)
+		(at 632.4600 91.4400 0)
+		(effects
+			(font
+				(size 0.8 0.8)
+			)
+			(justify left bottom)
+		)
+		(uuid 189b59ae-2cc9-5732-b36a-3dad15fd7f4e)
+	)
+	(no_connect
+		(at 628.6500 93.9800)
+		(uuid dc1ed179-df5d-50f3-80ac-489a38aef1e5)
+	)
+	(no_connect
+		(at 628.6500 96.5200)
+		(uuid 6dc5c6a5-b510-544a-af70-2218428da365)
+	)
+	(no_connect
+		(at 628.6500 99.0600)
+		(uuid a90a13de-301e-549a-ae8a-67748fa66475)
+	)
+	(no_connect
+		(at 628.6500 101.6000)
+		(uuid 330f3ff2-f113-5327-9362-763b15db724a)
+	)
+	(wire
+		(pts
+			(xy 628.6500 104.1400)
+			(xy 632.4600 104.1400)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid e61d0d31-bb44-59e4-8bdf-c4e938235c0f)
+	)
+	(global_label "SLOT_3V3"
+		(shape passive)
+		(at 632.4600 104.1400 0)
+		(effects
+			(font
+				(size 0.8 0.8)
+			)
+			(justify left bottom)
+		)
+		(uuid c994e41c-d50a-543c-b062-152a0272ad43)
+	)
+	(wire
+		(pts
+			(xy 628.6500 106.6800)
+			(xy 632.4600 106.6800)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid f2419acd-193e-5bf6-b45b-ba87f14bb277)
+	)
+	(global_label "GND"
+		(shape passive)
+		(at 632.4600 106.6800 0)
+		(effects
+			(font
+				(size 0.8 0.8)
+			)
+			(justify left bottom)
+		)
+		(uuid 4de97463-3b83-5316-9db8-65f0e7fb8567)
+	)
+	(wire
+		(pts
+			(xy 628.6500 109.2200)
+			(xy 632.4600 109.2200)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid cf6989f3-f7cd-5398-8e17-91306daad683)
+	)
+	(global_label "SLOT_3V3"
+		(shape passive)
+		(at 632.4600 109.2200 0)
+		(effects
+			(font
+				(size 0.8 0.8)
+			)
+			(justify left bottom)
+		)
+		(uuid b9441c0d-afad-5596-9825-864903a4f93b)
+	)
+	(wire
+		(pts
+			(xy 628.6500 111.7600)
+			(xy 632.4600 111.7600)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid c0af4b9e-ffd5-599b-acb6-f88ea0c2c084)
+	)
+	(global_label "GND"
+		(shape passive)
+		(at 632.4600 111.7600 0)
+		(effects
+			(font
+				(size 0.8 0.8)
+			)
+			(justify left bottom)
+		)
+		(uuid 2d944813-240d-521a-8475-db98059adde2)
+	)
+	(wire
+		(pts
+			(xy 628.6500 114.3000)
+			(xy 632.4600 114.3000)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid 0ff7f39e-0956-55f1-91d8-28ca9568fbf8)
+	)
+	(global_label "SLOT_3V3"
+		(shape passive)
+		(at 632.4600 114.3000 0)
+		(effects
+			(font
+				(size 0.8 0.8)
+			)
+			(justify left bottom)
+		)
+		(uuid f913c32a-2e39-51e4-9d9c-feebffcd2412)
+	)
+	(wire
+		(pts
+			(xy 628.6500 116.8400)
+			(xy 632.4600 116.8400)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid e5ed24a0-b8da-532c-8227-b2ed9a9896c7)
+	)
+	(global_label "GND"
+		(shape passive)
+		(at 632.4600 116.8400 0)
+		(effects
+			(font
+				(size 0.8 0.8)
+			)
+			(justify left bottom)
+		)
+		(uuid 1ae4b44b-a940-5c85-be82-03088bb6c0d1)
+	)
+	(wire
+		(pts
+			(xy 628.6500 119.3800)
+			(xy 632.4600 119.3800)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid 68df9f3d-35a0-5f89-af05-cc4e218039b1)
+	)
+	(global_label "GND"
+		(shape passive)
+		(at 632.4600 119.3800 0)
+		(effects
+			(font
+				(size 0.8 0.8)
+			)
+			(justify left bottom)
+		)
+		(uuid 30010e89-0ec2-5398-9392-1878281a451e)
+	)
+	(wire
+		(pts
+			(xy 628.6500 121.9200)
+			(xy 632.4600 121.9200)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid 6732d67f-8188-58c0-8181-76d1bce5ba3b)
+	)
+	(global_label "GND"
+		(shape passive)
+		(at 632.4600 121.9200 0)
+		(effects
+			(font
+				(size 0.8 0.8)
+			)
+			(justify left bottom)
+		)
+		(uuid f0d3a6c1-2b51-581d-8054-24dcba97d934)
+	)
+	(symbol
+		(lib_id "Shelf:SATA_J2")
+		(at 613.4100 35.5600 0)
+		(unit 1)
+		(in_bom yes)
+		(on_board yes)
+		(uuid 02d2a9bb-245b-56f8-833a-df7318751058)
+		(property "Reference" "J2"
+			(at 600.4100 31.5600 0)
+			(effects
+				(font
+					(size 1.0 1.0)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "TE 1-2199230-6 M-key"
+			(at 600.4100 33.7600 0)
+			(effects
+				(font
+					(size 1.0 1.0)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Local:1-2199230-6"
+			(at 613.4100 35.5600 0)
+			(effects
+				(font
+					(size 1.0 1.0)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+		(instances
+			(project "SATA"
+				(path "/c3a5412f-e25f-5585-8cf7-0365a51347a8"
+					(reference "J2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 598.1700 140.9700)
+			(xy 594.3600 140.9700)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid 4509a3cd-fec3-5ab4-8763-4f1d0974c941)
+	)
+	(global_label "SLOT_3V3"
+		(shape passive)
+		(at 594.3600 140.9700 180)
+		(effects
+			(font
+				(size 0.8 0.8)
+			)
+			(justify right bottom)
+		)
+		(uuid 4c4a0263-948d-5ed4-b991-1637bd7e6adf)
+	)
+	(wire
+		(pts
+			(xy 628.6500 140.9700)
+			(xy 632.4600 140.9700)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid e09a4467-85e3-50bd-8cc1-f34bbee33754)
+	)
+	(global_label "GND"
+		(shape passive)
+		(at 632.4600 140.9700 0)
+		(effects
+			(font
+				(size 0.8 0.8)
+			)
+			(justify left bottom)
+		)
+		(uuid 994071e9-100b-56aa-aec8-c1f58be0a141)
+	)
+	(symbol
+		(lib_id "Shelf:SATA_C1")
+		(at 613.4100 138.4300 0)
+		(unit 1)
+		(in_bom yes)
+		(on_board yes)
+		(uuid fd4f956a-a042-53c2-8ac0-02af6e7d56c3)
+		(property "Reference" "C1"
+			(at 600.4100 134.4300 0)
+			(effects
+				(font
+					(size 1.0 1.0)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "10uF"
+			(at 600.4100 136.6300 0)
+			(effects
+				(font
+					(size 1.0 1.0)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Local:C_0805_2012Metric"
+			(at 613.4100 138.4300 0)
+			(effects
+				(font
+					(size 1.0 1.0)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+		(instances
+			(project "SATA"
+				(path "/c3a5412f-e25f-5585-8cf7-0365a51347a8"
+					(reference "C1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 598.1700 157.4800)
+			(xy 594.3600 157.4800)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid 9ab108fd-528c-50a1-b513-4cbc166fcaf0)
+	)
+	(global_label "SLOT_3V3"
+		(shape passive)
+		(at 594.3600 157.4800 180)
+		(effects
+			(font
+				(size 0.8 0.8)
+			)
+			(justify right bottom)
+		)
+		(uuid 431ca265-c7d5-5ce8-acdb-ee8cebc42ad0)
+	)
+	(wire
+		(pts
+			(xy 628.6500 157.4800)
+			(xy 632.4600 157.4800)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid 3f8f9cd7-2618-5a3e-8cbb-da69f50447dc)
+	)
+	(global_label "GND"
+		(shape passive)
+		(at 632.4600 157.4800 0)
+		(effects
+			(font
+				(size 0.8 0.8)
+			)
+			(justify left bottom)
+		)
+		(uuid 9c23a044-82e2-5a9d-a37b-7c02a1e6c181)
+	)
+	(symbol
+		(lib_id "Shelf:SATA_C2")
+		(at 613.4100 154.9400 0)
+		(unit 1)
+		(in_bom yes)
+		(on_board yes)
+		(uuid 3b8fcbb3-8706-5939-a796-b06eb5ac0e06)
+		(property "Reference" "C2"
+			(at 600.4100 150.9400 0)
+			(effects
+				(font
+					(size 1.0 1.0)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "100nF"
+			(at 600.4100 153.1400 0)
+			(effects
+				(font
+					(size 1.0 1.0)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Local:C_0805_2012Metric"
+			(at 613.4100 154.9400 0)
+			(effects
+				(font
+					(size 1.0 1.0)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+		(instances
+			(project "SATA"
+				(path "/c3a5412f-e25f-5585-8cf7-0365a51347a8"
+					(reference "C2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Shelf:SATA_H5")
+		(at 613.4100 171.4500 0)
+		(unit 1)
+		(in_bom no)
+		(on_board yes)
+		(uuid 5b8e18ee-4941-521e-a451-67e7e75f719b)
+		(property "Reference" "H5"
+			(at 600.4100 167.4500 0)
+			(effects
+				(font
+					(size 1.0 1.0)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "M2 module retention"
+			(at 600.4100 169.6500 0)
+			(effects
+				(font
+					(size 1.0 1.0)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Local:MountingHole_2.2mm_M2"
+			(at 613.4100 171.4500 0)
+			(effects
+				(font
+					(size 1.0 1.0)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+		(instances
+			(project "SATA"
+				(path "/c3a5412f-e25f-5585-8cf7-0365a51347a8"
+					(reference "H5")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 598.1700 187.9600)
+			(xy 594.3600 187.9600)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid 6990028a-5f59-546d-b9f0-43a069c4aec9)
+	)
+	(global_label "CLKREQ"
+		(shape passive)
+		(at 594.3600 187.9600 180)
+		(effects
+			(font
+				(size 0.8 0.8)
+			)
+			(justify right bottom)
+		)
+		(uuid e3a76656-32a3-550b-b089-540eb42bf80d)
+	)
+	(wire
+		(pts
+			(xy 628.6500 187.9600)
+			(xy 632.4600 187.9600)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid a40286b3-eb5d-5544-ac0c-dc25a4010945)
+	)
+	(global_label "SLOT_3V3"
+		(shape passive)
+		(at 632.4600 187.9600 0)
+		(effects
+			(font
+				(size 0.8 0.8)
+			)
+			(justify left bottom)
+		)
+		(uuid 9902b355-b9f3-55e0-b8f2-9644c1b55149)
+	)
+	(symbol
+		(lib_id "Shelf:SATA_R1")
+		(at 613.4100 185.4200 0)
+		(unit 1)
+		(in_bom yes)
+		(on_board yes)
+		(uuid 9fdda766-ccca-522b-a9d3-27f80fc5950c)
+		(property "Reference" "R1"
+			(at 600.4100 181.4200 0)
+			(effects
+				(font
+					(size 1.0 1.0)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "10k"
+			(at 600.4100 183.6200 0)
+			(effects
+				(font
+					(size 1.0 1.0)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Local:R_0603_1608Metric"
+			(at 613.4100 185.4200 0)
+			(effects
+				(font
+					(size 1.0 1.0)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+		(instances
+			(project "SATA"
+				(path "/c3a5412f-e25f-5585-8cf7-0365a51347a8"
+					(reference "R1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(text "Mounting"
+		(at 18.0000 285.0000 0)
+		(effects
+			(font
+				(size 3 3)
+			)
+			(justify left bottom)
+		)
+		(uuid fdfc5fce-c144-5481-9f7f-cd36a3837920)
+	)
+	(symbol
+		(lib_id "Shelf:SATA_H1")
+		(at 63.5000 299.7200 0)
+		(unit 1)
+		(in_bom no)
+		(on_board yes)
+		(uuid 192df2d7-bbd9-5e55-9ecf-747a720f5cf3)
+		(property "Reference" "H1"
+			(at 50.5000 295.7200 0)
+			(effects
+				(font
+					(size 1.0 1.0)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "M3 clearance"
+			(at 50.5000 297.9200 0)
+			(effects
+				(font
+					(size 1.0 1.0)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Local:MountingHole_3.2mm_M3"
+			(at 63.5000 299.7200 0)
+			(effects
+				(font
+					(size 1.0 1.0)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+		(instances
+			(project "SATA"
+				(path "/c3a5412f-e25f-5585-8cf7-0365a51347a8"
+					(reference "H1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Shelf:SATA_H2")
+		(at 63.5000 313.6900 0)
+		(unit 1)
+		(in_bom no)
+		(on_board yes)
+		(uuid 0537dd16-e5a1-5d99-bd02-9e444841037a)
+		(property "Reference" "H2"
+			(at 50.5000 309.6900 0)
+			(effects
+				(font
+					(size 1.0 1.0)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "M3 clearance"
+			(at 50.5000 311.8900 0)
+			(effects
+				(font
+					(size 1.0 1.0)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Local:MountingHole_3.2mm_M3"
+			(at 63.5000 313.6900 0)
+			(effects
+				(font
+					(size 1.0 1.0)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+		(instances
+			(project "SATA"
+				(path "/c3a5412f-e25f-5585-8cf7-0365a51347a8"
+					(reference "H2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Shelf:SATA_H3")
+		(at 63.5000 327.6600 0)
+		(unit 1)
+		(in_bom no)
+		(on_board yes)
+		(uuid 08e91e84-efe6-5355-aa4a-e9398e16429a)
+		(property "Reference" "H3"
+			(at 50.5000 323.6600 0)
+			(effects
+				(font
+					(size 1.0 1.0)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "M3 clearance"
+			(at 50.5000 325.8600 0)
+			(effects
+				(font
+					(size 1.0 1.0)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Local:MountingHole_3.2mm_M3"
+			(at 63.5000 327.6600 0)
+			(effects
+				(font
+					(size 1.0 1.0)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+		(instances
+			(project "SATA"
+				(path "/c3a5412f-e25f-5585-8cf7-0365a51347a8"
+					(reference "H3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Shelf:SATA_H4")
+		(at 63.5000 341.6300 0)
+		(unit 1)
+		(in_bom no)
+		(on_board yes)
+		(uuid 4e8ac6ae-b935-55ec-b652-3beb3feb3169)
+		(property "Reference" "H4"
+			(at 50.5000 337.6300 0)
+			(effects
+				(font
+					(size 1.0 1.0)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "M3 clearance"
+			(at 50.5000 339.8300 0)
+			(effects
+				(font
+					(size 1.0 1.0)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Local:MountingHole_3.2mm_M3"
+			(at 63.5000 341.6300 0)
+			(effects
+				(font
+					(size 1.0 1.0)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+		(instances
+			(project "SATA"
+				(path "/c3a5412f-e25f-5585-8cf7-0365a51347a8"
+					(reference "H4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(text "Drive power"
+		(at 568.0000 285.0000 0)
+		(effects
+			(font
+				(size 3 3)
+			)
+			(justify left bottom)
+		)
+		(uuid 4f7cf1bd-d9db-502a-bc6b-f92d58330fa5)
+	)
+	(wire
+		(pts
+			(xy 598.1700 302.2600)
+			(xy 594.3600 302.2600)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid d864d6e6-4587-59d9-b234-5fb07b91a5d7)
+	)
+	(global_label "SHELF_5V"
+		(shape passive)
+		(at 594.3600 302.2600 180)
+		(effects
+			(font
+				(size 0.8 0.8)
+			)
+			(justify right bottom)
+		)
+		(uuid 1a10c59b-743c-5555-bf5b-b57ffba7d5a1)
+	)
+	(wire
+		(pts
+			(xy 628.6500 302.2600)
+			(xy 632.4600 302.2600)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid c1ed1ecb-bcc3-5c2c-b8d1-37609c9f8585)
+	)
+	(global_label "GND"
+		(shape passive)
+		(at 632.4600 302.2600 0)
+		(effects
+			(font
+				(size 0.8 0.8)
+			)
+			(justify left bottom)
+		)
+		(uuid 5140fc78-c4f2-520e-9e98-9e6e6b459492)
+	)
+	(symbol
+		(lib_id "Shelf:SATA_J3")
+		(at 613.4100 299.7200 0)
+		(unit 1)
+		(in_bom yes)
+		(on_board yes)
+		(uuid 0486afc2-f93b-5cfd-95fe-1491b5eed416)
+		(property "Reference" "J3"
+			(at 600.4100 295.7200 0)
+			(effects
+				(font
+					(size 1.0 1.0)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "MKDS 1,5/2-5,08"
+			(at 600.4100 297.9200 0)
+			(effects
+				(font
+					(size 1.0 1.0)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Local:TerminalBlock_Phoenix_MKDS-1_5-2-5.08_1x02_P5.08mm_Horizontal"
+			(at 613.4100 299.7200 0)
+			(effects
+				(font
+					(size 1.0 1.0)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+		(instances
+			(project "SATA"
+				(path "/c3a5412f-e25f-5585-8cf7-0365a51347a8"
+					(reference "J3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 598.1700 318.7700)
+			(xy 594.3600 318.7700)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid 83256db7-1760-51c7-90ae-bb845ec0d202)
+	)
+	(global_label "DRIVE1_5V"
+		(shape passive)
+		(at 594.3600 318.7700 180)
+		(effects
+			(font
+				(size 0.8 0.8)
+			)
+			(justify right bottom)
+		)
+		(uuid 08cb47ee-62dc-550b-905f-6ad45f63a9c2)
+	)
+	(wire
+		(pts
+			(xy 628.6500 318.7700)
+			(xy 632.4600 318.7700)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid 71325ad2-945f-5a9d-ba4b-9e39cd200783)
+	)
+	(global_label "GND"
+		(shape passive)
+		(at 632.4600 318.7700 0)
+		(effects
+			(font
+				(size 0.8 0.8)
+			)
+			(justify left bottom)
+		)
+		(uuid e476cd42-6244-5553-88e1-c098aa81e07c)
+	)
+	(symbol
+		(lib_id "Shelf:SATA_J4")
+		(at 613.4100 316.2300 0)
+		(unit 1)
+		(in_bom yes)
+		(on_board yes)
+		(uuid 69781901-c6ae-5c37-8f9e-b6eb651ac584)
+		(property "Reference" "J4"
+			(at 600.4100 312.2300 0)
+			(effects
+				(font
+					(size 1.0 1.0)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "43650-0215"
+			(at 600.4100 314.4300 0)
+			(effects
+				(font
+					(size 1.0 1.0)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Local:Molex_Micro-Fit_3.0_43650-0215_1x02_P3.00mm_Vertical"
+			(at 613.4100 316.2300 0)
+			(effects
+				(font
+					(size 1.0 1.0)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+		(instances
+			(project "SATA"
+				(path "/c3a5412f-e25f-5585-8cf7-0365a51347a8"
+					(reference "J4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 598.1700 335.2800)
+			(xy 594.3600 335.2800)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid 2a78deaa-3366-5ce6-8dd7-7b9573647cd9)
+	)
+	(global_label "DRIVE2_5V"
+		(shape passive)
+		(at 594.3600 335.2800 180)
+		(effects
+			(font
+				(size 0.8 0.8)
+			)
+			(justify right bottom)
+		)
+		(uuid c08dc0b4-d3a4-5109-a88e-9a3ce1a8aaaa)
+	)
+	(wire
+		(pts
+			(xy 628.6500 335.2800)
+			(xy 632.4600 335.2800)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid c868358c-57dd-5066-bdb7-86a78b3c98de)
+	)
+	(global_label "GND"
+		(shape passive)
+		(at 632.4600 335.2800 0)
+		(effects
+			(font
+				(size 0.8 0.8)
+			)
+			(justify left bottom)
+		)
+		(uuid 3556649a-37bc-5531-954f-25c2fe98133b)
+	)
+	(symbol
+		(lib_id "Shelf:SATA_J5")
+		(at 613.4100 332.7400 0)
+		(unit 1)
+		(in_bom yes)
+		(on_board yes)
+		(uuid 6c8ed649-7d2c-5073-be05-15d6b47b9ca6)
+		(property "Reference" "J5"
+			(at 600.4100 328.7400 0)
+			(effects
+				(font
+					(size 1.0 1.0)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "43650-0215"
+			(at 600.4100 330.9400 0)
+			(effects
+				(font
+					(size 1.0 1.0)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Local:Molex_Micro-Fit_3.0_43650-0215_1x02_P3.00mm_Vertical"
+			(at 613.4100 332.7400 0)
+			(effects
+				(font
+					(size 1.0 1.0)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+		(instances
+			(project "SATA"
+				(path "/c3a5412f-e25f-5585-8cf7-0365a51347a8"
+					(reference "J5")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 598.1700 351.7900)
+			(xy 594.3600 351.7900)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid b0fb240f-0a02-59f5-80da-bf1aa66d965b)
+	)
+	(global_label "DRIVE3_5V"
+		(shape passive)
+		(at 594.3600 351.7900 180)
+		(effects
+			(font
+				(size 0.8 0.8)
+			)
+			(justify right bottom)
+		)
+		(uuid d0d653b9-85af-5104-9ae1-d8668ce314c1)
+	)
+	(wire
+		(pts
+			(xy 628.6500 351.7900)
+			(xy 632.4600 351.7900)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid ecc0cb5c-9357-5655-9000-ee0923292fc3)
+	)
+	(global_label "GND"
+		(shape passive)
+		(at 632.4600 351.7900 0)
+		(effects
+			(font
+				(size 0.8 0.8)
+			)
+			(justify left bottom)
+		)
+		(uuid a0892dfc-2ae7-5ce7-b5a9-b99fdd3c8ad7)
+	)
+	(symbol
+		(lib_id "Shelf:SATA_J6")
+		(at 613.4100 349.2500 0)
+		(unit 1)
+		(in_bom yes)
+		(on_board yes)
+		(uuid 07eaa8e0-63b1-5eea-a152-4d708208ddf7)
+		(property "Reference" "J6"
+			(at 600.4100 345.2500 0)
+			(effects
+				(font
+					(size 1.0 1.0)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "43650-0215"
+			(at 600.4100 347.4500 0)
+			(effects
+				(font
+					(size 1.0 1.0)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Local:Molex_Micro-Fit_3.0_43650-0215_1x02_P3.00mm_Vertical"
+			(at 613.4100 349.2500 0)
+			(effects
+				(font
+					(size 1.0 1.0)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+		(instances
+			(project "SATA"
+				(path "/c3a5412f-e25f-5585-8cf7-0365a51347a8"
+					(reference "J6")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 598.1700 368.3000)
+			(xy 594.3600 368.3000)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid 71914d61-d5fd-56f2-9ecf-034ff7113f7c)
+	)
+	(global_label "DRIVE4_5V"
+		(shape passive)
+		(at 594.3600 368.3000 180)
+		(effects
+			(font
+				(size 0.8 0.8)
+			)
+			(justify right bottom)
+		)
+		(uuid dfd3c08b-ac2b-5c70-bd0c-263e432b7dd8)
+	)
+	(wire
+		(pts
+			(xy 628.6500 368.3000)
+			(xy 632.4600 368.3000)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid 1366a24c-4aba-55d0-a103-0eaecb9e512e)
+	)
+	(global_label "GND"
+		(shape passive)
+		(at 632.4600 368.3000 0)
+		(effects
+			(font
+				(size 0.8 0.8)
+			)
+			(justify left bottom)
+		)
+		(uuid 97957422-21d1-5a75-9a05-cae0678d1f32)
+	)
+	(symbol
+		(lib_id "Shelf:SATA_J7")
+		(at 613.4100 365.7600 0)
+		(unit 1)
+		(in_bom yes)
+		(on_board yes)
+		(uuid 1525a371-d4c4-5245-80a9-b11807beb1e1)
+		(property "Reference" "J7"
+			(at 600.4100 361.7600 0)
+			(effects
+				(font
+					(size 1.0 1.0)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "43650-0215"
+			(at 600.4100 363.9600 0)
+			(effects
+				(font
+					(size 1.0 1.0)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Local:Molex_Micro-Fit_3.0_43650-0215_1x02_P3.00mm_Vertical"
+			(at 613.4100 365.7600 0)
+			(effects
+				(font
+					(size 1.0 1.0)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+		(instances
+			(project "SATA"
+				(path "/c3a5412f-e25f-5585-8cf7-0365a51347a8"
+					(reference "J7")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 598.1700 384.8100)
+			(xy 594.3600 384.8100)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid e4608b86-74fc-53fc-8ea9-8ac56db28ce7)
+	)
+	(global_label "SHELF_5V"
+		(shape passive)
+		(at 594.3600 384.8100 180)
+		(effects
+			(font
+				(size 0.8 0.8)
+			)
+			(justify right bottom)
+		)
+		(uuid bd54e4dc-2691-5a89-a6e1-63cbf2465750)
+	)
+	(wire
+		(pts
+			(xy 628.6500 384.8100)
+			(xy 632.4600 384.8100)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid 0345d02a-18d6-5cdf-ae21-e060ab59644a)
+	)
+	(global_label "DRIVE1_5V"
+		(shape passive)
+		(at 632.4600 384.8100 0)
+		(effects
+			(font
+				(size 0.8 0.8)
+			)
+			(justify left bottom)
+		)
+		(uuid e976b21c-0bad-53f7-9619-d35ad0288639)
+	)
+	(symbol
+		(lib_id "Shelf:SATA_F1")
+		(at 613.4100 382.2700 0)
+		(unit 1)
+		(in_bom yes)
+		(on_board yes)
+		(uuid b094004d-6169-5b57-9cea-4515d066ebcb)
+		(property "Reference" "F1"
+			(at 600.4100 378.2700 0)
+			(effects
+				(font
+					(size 1.0 1.0)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "2A 0466002.NR"
+			(at 600.4100 380.4700 0)
+			(effects
+				(font
+					(size 1.0 1.0)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Local:Fuse_1206_3216Metric"
+			(at 613.4100 382.2700 0)
+			(effects
+				(font
+					(size 1.0 1.0)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+		(instances
+			(project "SATA"
+				(path "/c3a5412f-e25f-5585-8cf7-0365a51347a8"
+					(reference "F1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 598.1700 401.3200)
+			(xy 594.3600 401.3200)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid 448b5123-d07e-5d22-902f-299516a8998d)
+	)
+	(global_label "SHELF_5V"
+		(shape passive)
+		(at 594.3600 401.3200 180)
+		(effects
+			(font
+				(size 0.8 0.8)
+			)
+			(justify right bottom)
+		)
+		(uuid 96dd083d-7744-58e5-8696-d0d9ca46dd63)
+	)
+	(wire
+		(pts
+			(xy 628.6500 401.3200)
+			(xy 632.4600 401.3200)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid f2baff0c-f7d0-5de8-9a3a-b1da7cc3571a)
+	)
+	(global_label "DRIVE2_5V"
+		(shape passive)
+		(at 632.4600 401.3200 0)
+		(effects
+			(font
+				(size 0.8 0.8)
+			)
+			(justify left bottom)
+		)
+		(uuid e82c0f9a-5125-5020-ae06-803e5e6fee22)
+	)
+	(symbol
+		(lib_id "Shelf:SATA_F2")
+		(at 613.4100 398.7800 0)
+		(unit 1)
+		(in_bom yes)
+		(on_board yes)
+		(uuid 42d91956-9376-5ef0-8c07-c1b177db85e4)
+		(property "Reference" "F2"
+			(at 600.4100 394.7800 0)
+			(effects
+				(font
+					(size 1.0 1.0)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "2A 0466002.NR"
+			(at 600.4100 396.9800 0)
+			(effects
+				(font
+					(size 1.0 1.0)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Local:Fuse_1206_3216Metric"
+			(at 613.4100 398.7800 0)
+			(effects
+				(font
+					(size 1.0 1.0)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+		(instances
+			(project "SATA"
+				(path "/c3a5412f-e25f-5585-8cf7-0365a51347a8"
+					(reference "F2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 598.1700 417.8300)
+			(xy 594.3600 417.8300)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid 96d50a1b-48a8-5ffb-bf68-0b563e79d706)
+	)
+	(global_label "SHELF_5V"
+		(shape passive)
+		(at 594.3600 417.8300 180)
+		(effects
+			(font
+				(size 0.8 0.8)
+			)
+			(justify right bottom)
+		)
+		(uuid 27a5b8d9-c854-5f88-9bc7-afea8344dd1a)
+	)
+	(wire
+		(pts
+			(xy 628.6500 417.8300)
+			(xy 632.4600 417.8300)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid d8e56126-812b-5734-8292-b647a78453e9)
+	)
+	(global_label "DRIVE3_5V"
+		(shape passive)
+		(at 632.4600 417.8300 0)
+		(effects
+			(font
+				(size 0.8 0.8)
+			)
+			(justify left bottom)
+		)
+		(uuid b8172cee-e46c-540e-b70b-e398242fd784)
+	)
+	(symbol
+		(lib_id "Shelf:SATA_F3")
+		(at 613.4100 415.2900 0)
+		(unit 1)
+		(in_bom yes)
+		(on_board yes)
+		(uuid 6924a133-b608-54f8-ba19-6aa65f1716c2)
+		(property "Reference" "F3"
+			(at 600.4100 411.2900 0)
+			(effects
+				(font
+					(size 1.0 1.0)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "2A 0466002.NR"
+			(at 600.4100 413.4900 0)
+			(effects
+				(font
+					(size 1.0 1.0)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Local:Fuse_1206_3216Metric"
+			(at 613.4100 415.2900 0)
+			(effects
+				(font
+					(size 1.0 1.0)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+		(instances
+			(project "SATA"
+				(path "/c3a5412f-e25f-5585-8cf7-0365a51347a8"
+					(reference "F3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 598.1700 434.3400)
+			(xy 594.3600 434.3400)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid 2c2c4a01-327d-5069-ba35-1140b3b23acb)
+	)
+	(global_label "SHELF_5V"
+		(shape passive)
+		(at 594.3600 434.3400 180)
+		(effects
+			(font
+				(size 0.8 0.8)
+			)
+			(justify right bottom)
+		)
+		(uuid 5da80365-7824-56d3-ba07-a22fdc953814)
+	)
+	(wire
+		(pts
+			(xy 628.6500 434.3400)
+			(xy 632.4600 434.3400)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid e8461f4e-e5ba-59fb-b20d-f0a6b0413ac8)
+	)
+	(global_label "DRIVE4_5V"
+		(shape passive)
+		(at 632.4600 434.3400 0)
+		(effects
+			(font
+				(size 0.8 0.8)
+			)
+			(justify left bottom)
+		)
+		(uuid 43aa0bf2-6900-514d-9495-d5254e18eae5)
+	)
+	(symbol
+		(lib_id "Shelf:SATA_F4")
+		(at 613.4100 431.8000 0)
+		(unit 1)
+		(in_bom yes)
+		(on_board yes)
+		(uuid ac747fd1-7784-5ea5-a392-65ed91ad4ec4)
+		(property "Reference" "F4"
+			(at 600.4100 427.8000 0)
+			(effects
+				(font
+					(size 1.0 1.0)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "2A 0466002.NR"
+			(at 600.4100 430.0000 0)
+			(effects
+				(font
+					(size 1.0 1.0)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Local:Fuse_1206_3216Metric"
+			(at 613.4100 431.8000 0)
+			(effects
+				(font
+					(size 1.0 1.0)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+		(instances
+			(project "SATA"
+				(path "/c3a5412f-e25f-5585-8cf7-0365a51347a8"
+					(reference "F4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(sheet_instances
+		(path "/"
+			(page "1")
+		)
+	)
+)

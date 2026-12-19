@@ -1,0 +1,6 @@
+Four 69.85 x 100.45 x 7 mm drives. Lower surfaces z=6,18,30,42 mm.
+Top drive ends at z=49 mm. PCB underside z=54 mm. Bare deck-to-drive gap 5 mm.
+OpenSCAD exact-solid intersection between the four drive envelopes and new posts/nominal board was empty.
+Print STL closed manifold: 2380 triangles, every mesh edge shared by two faces.
+Print bounds: 80.70 x 145.50 x 54.00 mm.
+Power/data plug bodies, wire bends, rear riser, manufacturing tolerances and the operating temperature have not been physically tested.

@@ -1,0 +1,7 @@
+Reference,Value,Footprint,Circuit
+P1,HSEC8 keyed edge,Connector_Samtec_HSEC8:Samtec_HSEC8-113-X-X-DV_2x13_P0.8mm_Edge,Cassette interface
+J1,TE 1-2199230-6 M key,footprint:1-2199230-6,NVMe socket
+R1,10k,Resistor_SMD:R_0603_1608Metric,NVMe socket
+C1,10uF,Capacitor_SMD:C_0805_2012Metric,NVMe socket
+C2,100nF,Capacitor_SMD:C_0805_2012Metric,NVMe socket
+H1,2280 mounting axis,MountingHole:MountingHole_2.7mm_M2.5_Pad_TopOnly,Mounting

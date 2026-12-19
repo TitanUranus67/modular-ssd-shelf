@@ -1,0 +1,2080 @@
+(kicad_symbol_lib
+	(version 20241209)
+	(generator kicad_symbol_editor)
+	(symbol "Blade_P1"
+		(pin_names
+			(offset 0.45)
+		)
+		(in_bom yes)
+		(on_board yes)
+		(property "Reference" "P"
+			(at 0.0000 2.0000 0)
+			(effects
+				(font
+					(size 1.0 1.0)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "HSEC8 keyed edge"
+			(at 0.0000 4.0000 0)
+			(effects
+				(font
+					(size 1.0 1.0)
+				)
+				(justify left)
+			)
+		)
+		(symbol "Blade_P1_0_1"
+			(rectangle
+				(start -12.7 0)
+				(end 12.7 -36.0200)
+				(stroke
+					(width 0.2)
+					(type default)
+				)
+				(fill
+					(type background)
+				)
+			)
+		)
+		(symbol "Blade_P1_1_1"
+			(pin passive line
+				(at -15.2400 -2.5400 0)
+				(length 2.54)
+				(name "1"
+					(effects
+						(font
+							(size 0.8 0.8)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 0.75 0.75)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at -15.2400 -5.0800 0)
+				(length 2.54)
+				(name "2"
+					(effects
+						(font
+							(size 0.8 0.8)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 0.75 0.75)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at -15.2400 -7.6200 0)
+				(length 2.54)
+				(name "3"
+					(effects
+						(font
+							(size 0.8 0.8)
+						)
+					)
+				)
+				(number "3"
+					(effects
+						(font
+							(size 0.75 0.75)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at -15.2400 -10.1600 0)
+				(length 2.54)
+				(name "4"
+					(effects
+						(font
+							(size 0.8 0.8)
+						)
+					)
+				)
+				(number "4"
+					(effects
+						(font
+							(size 0.75 0.75)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at -15.2400 -12.7000 0)
+				(length 2.54)
+				(name "5"
+					(effects
+						(font
+							(size 0.8 0.8)
+						)
+					)
+				)
+				(number "5"
+					(effects
+						(font
+							(size 0.75 0.75)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at -15.2400 -15.2400 0)
+				(length 2.54)
+				(name "6"
+					(effects
+						(font
+							(size 0.8 0.8)
+						)
+					)
+				)
+				(number "6"
+					(effects
+						(font
+							(size 0.75 0.75)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at -15.2400 -17.7800 0)
+				(length 2.54)
+				(name "7"
+					(effects
+						(font
+							(size 0.8 0.8)
+						)
+					)
+				)
+				(number "7"
+					(effects
+						(font
+							(size 0.75 0.75)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at -15.2400 -20.3200 0)
+				(length 2.54)
+				(name "8"
+					(effects
+						(font
+							(size 0.8 0.8)
+						)
+					)
+				)
+				(number "8"
+					(effects
+						(font
+							(size 0.75 0.75)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at -15.2400 -22.8600 0)
+				(length 2.54)
+				(name "9"
+					(effects
+						(font
+							(size 0.8 0.8)
+						)
+					)
+				)
+				(number "9"
+					(effects
+						(font
+							(size 0.75 0.75)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at -15.2400 -25.4000 0)
+				(length 2.54)
+				(name "10"
+					(effects
+						(font
+							(size 0.8 0.8)
+						)
+					)
+				)
+				(number "10"
+					(effects
+						(font
+							(size 0.75 0.75)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at -15.2400 -27.9400 0)
+				(length 2.54)
+				(name "11"
+					(effects
+						(font
+							(size 0.8 0.8)
+						)
+					)
+				)
+				(number "11"
+					(effects
+						(font
+							(size 0.75 0.75)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at -15.2400 -30.4800 0)
+				(length 2.54)
+				(name "12"
+					(effects
+						(font
+							(size 0.8 0.8)
+						)
+					)
+				)
+				(number "12"
+					(effects
+						(font
+							(size 0.75 0.75)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at -15.2400 -33.0200 0)
+				(length 2.54)
+				(name "13"
+					(effects
+						(font
+							(size 0.8 0.8)
+						)
+					)
+				)
+				(number "13"
+					(effects
+						(font
+							(size 0.75 0.75)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 15.2400 -2.5400 180)
+				(length 2.54)
+				(name "14"
+					(effects
+						(font
+							(size 0.8 0.8)
+						)
+					)
+				)
+				(number "14"
+					(effects
+						(font
+							(size 0.75 0.75)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 15.2400 -5.0800 180)
+				(length 2.54)
+				(name "15"
+					(effects
+						(font
+							(size 0.8 0.8)
+						)
+					)
+				)
+				(number "15"
+					(effects
+						(font
+							(size 0.75 0.75)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 15.2400 -7.6200 180)
+				(length 2.54)
+				(name "16"
+					(effects
+						(font
+							(size 0.8 0.8)
+						)
+					)
+				)
+				(number "16"
+					(effects
+						(font
+							(size 0.75 0.75)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 15.2400 -10.1600 180)
+				(length 2.54)
+				(name "17"
+					(effects
+						(font
+							(size 0.8 0.8)
+						)
+					)
+				)
+				(number "17"
+					(effects
+						(font
+							(size 0.75 0.75)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 15.2400 -12.7000 180)
+				(length 2.54)
+				(name "18"
+					(effects
+						(font
+							(size 0.8 0.8)
+						)
+					)
+				)
+				(number "18"
+					(effects
+						(font
+							(size 0.75 0.75)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 15.2400 -15.2400 180)
+				(length 2.54)
+				(name "19"
+					(effects
+						(font
+							(size 0.8 0.8)
+						)
+					)
+				)
+				(number "19"
+					(effects
+						(font
+							(size 0.75 0.75)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 15.2400 -17.7800 180)
+				(length 2.54)
+				(name "20"
+					(effects
+						(font
+							(size 0.8 0.8)
+						)
+					)
+				)
+				(number "20"
+					(effects
+						(font
+							(size 0.75 0.75)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 15.2400 -20.3200 180)
+				(length 2.54)
+				(name "21"
+					(effects
+						(font
+							(size 0.8 0.8)
+						)
+					)
+				)
+				(number "21"
+					(effects
+						(font
+							(size 0.75 0.75)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 15.2400 -22.8600 180)
+				(length 2.54)
+				(name "22"
+					(effects
+						(font
+							(size 0.8 0.8)
+						)
+					)
+				)
+				(number "22"
+					(effects
+						(font
+							(size 0.75 0.75)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 15.2400 -25.4000 180)
+				(length 2.54)
+				(name "23"
+					(effects
+						(font
+							(size 0.8 0.8)
+						)
+					)
+				)
+				(number "23"
+					(effects
+						(font
+							(size 0.75 0.75)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 15.2400 -27.9400 180)
+				(length 2.54)
+				(name "24"
+					(effects
+						(font
+							(size 0.8 0.8)
+						)
+					)
+				)
+				(number "24"
+					(effects
+						(font
+							(size 0.75 0.75)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 15.2400 -30.4800 180)
+				(length 2.54)
+				(name "25"
+					(effects
+						(font
+							(size 0.8 0.8)
+						)
+					)
+				)
+				(number "25"
+					(effects
+						(font
+							(size 0.75 0.75)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 15.2400 -33.0200 180)
+				(length 2.54)
+				(name "26"
+					(effects
+						(font
+							(size 0.8 0.8)
+						)
+					)
+				)
+				(number "26"
+					(effects
+						(font
+							(size 0.75 0.75)
+						)
+					)
+				)
+			)
+		)
+	)
+	(symbol "Blade_J1"
+		(pin_names
+			(offset 0.45)
+		)
+		(in_bom yes)
+		(on_board yes)
+		(property "Reference" "J"
+			(at 0.0000 2.0000 0)
+			(effects
+				(font
+					(size 1.0 1.0)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "TE 1-2199230-6 M key"
+			(at 0.0000 4.0000 0)
+			(effects
+				(font
+					(size 1.0 1.0)
+				)
+				(justify left)
+			)
+		)
+		(symbol "Blade_J1_0_1"
+			(rectangle
+				(start -12.7 0)
+				(end 12.7 -91.9000)
+				(stroke
+					(width 0.2)
+					(type default)
+				)
+				(fill
+					(type background)
+				)
+			)
+		)
+		(symbol "Blade_J1_1_1"
+			(pin passive line
+				(at -15.2400 -2.5400 0)
+				(length 2.54)
+				(name "GND_1"
+					(effects
+						(font
+							(size 0.8 0.8)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 0.75 0.75)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at -15.2400 -5.0800 0)
+				(length 2.54)
+				(name "3.3V_2"
+					(effects
+						(font
+							(size 0.8 0.8)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 0.75 0.75)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at -15.2400 -7.6200 0)
+				(length 2.54)
+				(name "GND_3"
+					(effects
+						(font
+							(size 0.8 0.8)
+						)
+					)
+				)
+				(number "3"
+					(effects
+						(font
+							(size 0.75 0.75)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at -15.2400 -10.1600 0)
+				(length 2.54)
+				(name "3.3V_4"
+					(effects
+						(font
+							(size 0.8 0.8)
+						)
+					)
+				)
+				(number "4"
+					(effects
+						(font
+							(size 0.75 0.75)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at -15.2400 -12.7000 0)
+				(length 2.54)
+				(name "PERn3_5"
+					(effects
+						(font
+							(size 0.8 0.8)
+						)
+					)
+				)
+				(number "5"
+					(effects
+						(font
+							(size 0.75 0.75)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at -15.2400 -15.2400 0)
+				(length 2.54)
+				(name "NC_6"
+					(effects
+						(font
+							(size 0.8 0.8)
+						)
+					)
+				)
+				(number "6"
+					(effects
+						(font
+							(size 0.75 0.75)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at -15.2400 -17.7800 0)
+				(length 2.54)
+				(name "PERp3_7"
+					(effects
+						(font
+							(size 0.8 0.8)
+						)
+					)
+				)
+				(number "7"
+					(effects
+						(font
+							(size 0.75 0.75)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at -15.2400 -20.3200 0)
+				(length 2.54)
+				(name "NC_8"
+					(effects
+						(font
+							(size 0.8 0.8)
+						)
+					)
+				)
+				(number "8"
+					(effects
+						(font
+							(size 0.75 0.75)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at -15.2400 -22.8600 0)
+				(length 2.54)
+				(name "GND_9"
+					(effects
+						(font
+							(size 0.8 0.8)
+						)
+					)
+				)
+				(number "9"
+					(effects
+						(font
+							(size 0.75 0.75)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at -15.2400 -25.4000 0)
+				(length 2.54)
+				(name "DAS_~{DSS}_~{LED1}_10"
+					(effects
+						(font
+							(size 0.8 0.8)
+						)
+					)
+				)
+				(number "10"
+					(effects
+						(font
+							(size 0.75 0.75)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at -15.2400 -27.9400 0)
+				(length 2.54)
+				(name "PETn3_11"
+					(effects
+						(font
+							(size 0.8 0.8)
+						)
+					)
+				)
+				(number "11"
+					(effects
+						(font
+							(size 0.75 0.75)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at -15.2400 -30.4800 0)
+				(length 2.54)
+				(name "3.3V_12"
+					(effects
+						(font
+							(size 0.8 0.8)
+						)
+					)
+				)
+				(number "12"
+					(effects
+						(font
+							(size 0.75 0.75)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at -15.2400 -33.0200 0)
+				(length 2.54)
+				(name "PETp3_13"
+					(effects
+						(font
+							(size 0.8 0.8)
+						)
+					)
+				)
+				(number "13"
+					(effects
+						(font
+							(size 0.75 0.75)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at -15.2400 -35.5600 0)
+				(length 2.54)
+				(name "3.3V_14"
+					(effects
+						(font
+							(size 0.8 0.8)
+						)
+					)
+				)
+				(number "14"
+					(effects
+						(font
+							(size 0.75 0.75)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at -15.2400 -38.1000 0)
+				(length 2.54)
+				(name "GND_15"
+					(effects
+						(font
+							(size 0.8 0.8)
+						)
+					)
+				)
+				(number "15"
+					(effects
+						(font
+							(size 0.75 0.75)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at -15.2400 -40.6400 0)
+				(length 2.54)
+				(name "3.3V_16"
+					(effects
+						(font
+							(size 0.8 0.8)
+						)
+					)
+				)
+				(number "16"
+					(effects
+						(font
+							(size 0.75 0.75)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at -15.2400 -43.1800 0)
+				(length 2.54)
+				(name "PERn2_17"
+					(effects
+						(font
+							(size 0.8 0.8)
+						)
+					)
+				)
+				(number "17"
+					(effects
+						(font
+							(size 0.75 0.75)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at -15.2400 -45.7200 0)
+				(length 2.54)
+				(name "3.3V_18"
+					(effects
+						(font
+							(size 0.8 0.8)
+						)
+					)
+				)
+				(number "18"
+					(effects
+						(font
+							(size 0.75 0.75)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at -15.2400 -48.2600 0)
+				(length 2.54)
+				(name "PERp2_19"
+					(effects
+						(font
+							(size 0.8 0.8)
+						)
+					)
+				)
+				(number "19"
+					(effects
+						(font
+							(size 0.75 0.75)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at -15.2400 -50.8000 0)
+				(length 2.54)
+				(name "NC_20"
+					(effects
+						(font
+							(size 0.8 0.8)
+						)
+					)
+				)
+				(number "20"
+					(effects
+						(font
+							(size 0.75 0.75)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at -15.2400 -53.3400 0)
+				(length 2.54)
+				(name "GND_21"
+					(effects
+						(font
+							(size 0.8 0.8)
+						)
+					)
+				)
+				(number "21"
+					(effects
+						(font
+							(size 0.75 0.75)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at -15.2400 -55.8800 0)
+				(length 2.54)
+				(name "NC_22"
+					(effects
+						(font
+							(size 0.8 0.8)
+						)
+					)
+				)
+				(number "22"
+					(effects
+						(font
+							(size 0.75 0.75)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at -15.2400 -58.4200 0)
+				(length 2.54)
+				(name "PETn2_23"
+					(effects
+						(font
+							(size 0.8 0.8)
+						)
+					)
+				)
+				(number "23"
+					(effects
+						(font
+							(size 0.75 0.75)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at -15.2400 -60.9600 0)
+				(length 2.54)
+				(name "NC_24"
+					(effects
+						(font
+							(size 0.8 0.8)
+						)
+					)
+				)
+				(number "24"
+					(effects
+						(font
+							(size 0.75 0.75)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at -15.2400 -63.5000 0)
+				(length 2.54)
+				(name "PETp2_25"
+					(effects
+						(font
+							(size 0.8 0.8)
+						)
+					)
+				)
+				(number "25"
+					(effects
+						(font
+							(size 0.75 0.75)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at -15.2400 -66.0400 0)
+				(length 2.54)
+				(name "NC_26"
+					(effects
+						(font
+							(size 0.8 0.8)
+						)
+					)
+				)
+				(number "26"
+					(effects
+						(font
+							(size 0.75 0.75)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at -15.2400 -68.5800 0)
+				(length 2.54)
+				(name "GND_27"
+					(effects
+						(font
+							(size 0.8 0.8)
+						)
+					)
+				)
+				(number "27"
+					(effects
+						(font
+							(size 0.75 0.75)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at -15.2400 -71.1200 0)
+				(length 2.54)
+				(name "NC_28"
+					(effects
+						(font
+							(size 0.8 0.8)
+						)
+					)
+				)
+				(number "28"
+					(effects
+						(font
+							(size 0.75 0.75)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at -15.2400 -73.6600 0)
+				(length 2.54)
+				(name "PERn1_29"
+					(effects
+						(font
+							(size 0.8 0.8)
+						)
+					)
+				)
+				(number "29"
+					(effects
+						(font
+							(size 0.75 0.75)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at -15.2400 -76.2000 0)
+				(length 2.54)
+				(name "NC_30"
+					(effects
+						(font
+							(size 0.8 0.8)
+						)
+					)
+				)
+				(number "30"
+					(effects
+						(font
+							(size 0.75 0.75)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at -15.2400 -78.7400 0)
+				(length 2.54)
+				(name "PERp1_31"
+					(effects
+						(font
+							(size 0.8 0.8)
+						)
+					)
+				)
+				(number "31"
+					(effects
+						(font
+							(size 0.75 0.75)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at -15.2400 -81.2800 0)
+				(length 2.54)
+				(name "NC_32"
+					(effects
+						(font
+							(size 0.8 0.8)
+						)
+					)
+				)
+				(number "32"
+					(effects
+						(font
+							(size 0.75 0.75)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at -15.2400 -83.8200 0)
+				(length 2.54)
+				(name "GND_33"
+					(effects
+						(font
+							(size 0.8 0.8)
+						)
+					)
+				)
+				(number "33"
+					(effects
+						(font
+							(size 0.75 0.75)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at -15.2400 -86.3600 0)
+				(length 2.54)
+				(name "NC_34"
+					(effects
+						(font
+							(size 0.8 0.8)
+						)
+					)
+				)
+				(number "34"
+					(effects
+						(font
+							(size 0.75 0.75)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at -15.2400 -88.9000 0)
+				(length 2.54)
+				(name "PETn1_35"
+					(effects
+						(font
+							(size 0.8 0.8)
+						)
+					)
+				)
+				(number "35"
+					(effects
+						(font
+							(size 0.75 0.75)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 15.2400 -2.5400 180)
+				(length 2.54)
+				(name "NC_36"
+					(effects
+						(font
+							(size 0.8 0.8)
+						)
+					)
+				)
+				(number "36"
+					(effects
+						(font
+							(size 0.75 0.75)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 15.2400 -5.0800 180)
+				(length 2.54)
+				(name "PETp1_37"
+					(effects
+						(font
+							(size 0.8 0.8)
+						)
+					)
+				)
+				(number "37"
+					(effects
+						(font
+							(size 0.75 0.75)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 15.2400 -7.6200 180)
+				(length 2.54)
+				(name "DEVSLP_38"
+					(effects
+						(font
+							(size 0.8 0.8)
+						)
+					)
+				)
+				(number "38"
+					(effects
+						(font
+							(size 0.75 0.75)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 15.2400 -10.1600 180)
+				(length 2.54)
+				(name "GND_39"
+					(effects
+						(font
+							(size 0.8 0.8)
+						)
+					)
+				)
+				(number "39"
+					(effects
+						(font
+							(size 0.75 0.75)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 15.2400 -12.7000 180)
+				(length 2.54)
+				(name "NC_40"
+					(effects
+						(font
+							(size 0.8 0.8)
+						)
+					)
+				)
+				(number "40"
+					(effects
+						(font
+							(size 0.75 0.75)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 15.2400 -15.2400 180)
+				(length 2.54)
+				(name "PERn0_SATA-B+_41"
+					(effects
+						(font
+							(size 0.8 0.8)
+						)
+					)
+				)
+				(number "41"
+					(effects
+						(font
+							(size 0.75 0.75)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 15.2400 -17.7800 180)
+				(length 2.54)
+				(name "NC_42"
+					(effects
+						(font
+							(size 0.8 0.8)
+						)
+					)
+				)
+				(number "42"
+					(effects
+						(font
+							(size 0.75 0.75)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 15.2400 -20.3200 180)
+				(length 2.54)
+				(name "PERp0_SATA-B-_43"
+					(effects
+						(font
+							(size 0.8 0.8)
+						)
+					)
+				)
+				(number "43"
+					(effects
+						(font
+							(size 0.75 0.75)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 15.2400 -22.8600 180)
+				(length 2.54)
+				(name "NC_44"
+					(effects
+						(font
+							(size 0.8 0.8)
+						)
+					)
+				)
+				(number "44"
+					(effects
+						(font
+							(size 0.75 0.75)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 15.2400 -25.4000 180)
+				(length 2.54)
+				(name "GND_45"
+					(effects
+						(font
+							(size 0.8 0.8)
+						)
+					)
+				)
+				(number "45"
+					(effects
+						(font
+							(size 0.75 0.75)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 15.2400 -27.9400 180)
+				(length 2.54)
+				(name "NC_46"
+					(effects
+						(font
+							(size 0.8 0.8)
+						)
+					)
+				)
+				(number "46"
+					(effects
+						(font
+							(size 0.75 0.75)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 15.2400 -30.4800 180)
+				(length 2.54)
+				(name "PETn0_SATA-A-_47"
+					(effects
+						(font
+							(size 0.8 0.8)
+						)
+					)
+				)
+				(number "47"
+					(effects
+						(font
+							(size 0.75 0.75)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 15.2400 -33.0200 180)
+				(length 2.54)
+				(name "NC_48"
+					(effects
+						(font
+							(size 0.8 0.8)
+						)
+					)
+				)
+				(number "48"
+					(effects
+						(font
+							(size 0.75 0.75)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 15.2400 -35.5600 180)
+				(length 2.54)
+				(name "PETp0_SATA-A+_49"
+					(effects
+						(font
+							(size 0.8 0.8)
+						)
+					)
+				)
+				(number "49"
+					(effects
+						(font
+							(size 0.75 0.75)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 15.2400 -38.1000 180)
+				(length 2.54)
+				(name "~{PERST}_50"
+					(effects
+						(font
+							(size 0.8 0.8)
+						)
+					)
+				)
+				(number "50"
+					(effects
+						(font
+							(size 0.75 0.75)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 15.2400 -40.6400 180)
+				(length 2.54)
+				(name "GND_51"
+					(effects
+						(font
+							(size 0.8 0.8)
+						)
+					)
+				)
+				(number "51"
+					(effects
+						(font
+							(size 0.75 0.75)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 15.2400 -43.1800 180)
+				(length 2.54)
+				(name "~{CLKREQ}_52"
+					(effects
+						(font
+							(size 0.8 0.8)
+						)
+					)
+				)
+				(number "52"
+					(effects
+						(font
+							(size 0.75 0.75)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 15.2400 -45.7200 180)
+				(length 2.54)
+				(name "REFCLKn_53"
+					(effects
+						(font
+							(size 0.8 0.8)
+						)
+					)
+				)
+				(number "53"
+					(effects
+						(font
+							(size 0.75 0.75)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 15.2400 -48.2600 180)
+				(length 2.54)
+				(name "~{PEWAKE}_54"
+					(effects
+						(font
+							(size 0.8 0.8)
+						)
+					)
+				)
+				(number "54"
+					(effects
+						(font
+							(size 0.75 0.75)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 15.2400 -50.8000 180)
+				(length 2.54)
+				(name "REFCLKp_55"
+					(effects
+						(font
+							(size 0.8 0.8)
+						)
+					)
+				)
+				(number "55"
+					(effects
+						(font
+							(size 0.75 0.75)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 15.2400 -53.3400 180)
+				(length 2.54)
+				(name "NC_56"
+					(effects
+						(font
+							(size 0.8 0.8)
+						)
+					)
+				)
+				(number "56"
+					(effects
+						(font
+							(size 0.75 0.75)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 15.2400 -55.8800 180)
+				(length 2.54)
+				(name "GND_57"
+					(effects
+						(font
+							(size 0.8 0.8)
+						)
+					)
+				)
+				(number "57"
+					(effects
+						(font
+							(size 0.75 0.75)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 15.2400 -58.4200 180)
+				(length 2.54)
+				(name "NC_58"
+					(effects
+						(font
+							(size 0.8 0.8)
+						)
+					)
+				)
+				(number "58"
+					(effects
+						(font
+							(size 0.75 0.75)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 15.2400 -60.9600 180)
+				(length 2.54)
+				(name "NC_67"
+					(effects
+						(font
+							(size 0.8 0.8)
+						)
+					)
+				)
+				(number "67"
+					(effects
+						(font
+							(size 0.75 0.75)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 15.2400 -63.5000 180)
+				(length 2.54)
+				(name "SUSCLK_68"
+					(effects
+						(font
+							(size 0.8 0.8)
+						)
+					)
+				)
+				(number "68"
+					(effects
+						(font
+							(size 0.75 0.75)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 15.2400 -66.0400 180)
+				(length 2.54)
+				(name "PEDET_69"
+					(effects
+						(font
+							(size 0.8 0.8)
+						)
+					)
+				)
+				(number "69"
+					(effects
+						(font
+							(size 0.75 0.75)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 15.2400 -68.5800 180)
+				(length 2.54)
+				(name "3.3V_70"
+					(effects
+						(font
+							(size 0.8 0.8)
+						)
+					)
+				)
+				(number "70"
+					(effects
+						(font
+							(size 0.75 0.75)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 15.2400 -71.1200 180)
+				(length 2.54)
+				(name "GND_71"
+					(effects
+						(font
+							(size 0.8 0.8)
+						)
+					)
+				)
+				(number "71"
+					(effects
+						(font
+							(size 0.75 0.75)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 15.2400 -73.6600 180)
+				(length 2.54)
+				(name "3.3V_72"
+					(effects
+						(font
+							(size 0.8 0.8)
+						)
+					)
+				)
+				(number "72"
+					(effects
+						(font
+							(size 0.75 0.75)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 15.2400 -76.2000 180)
+				(length 2.54)
+				(name "GND_73"
+					(effects
+						(font
+							(size 0.8 0.8)
+						)
+					)
+				)
+				(number "73"
+					(effects
+						(font
+							(size 0.75 0.75)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 15.2400 -78.7400 180)
+				(length 2.54)
+				(name "3.3V_74"
+					(effects
+						(font
+							(size 0.8 0.8)
+						)
+					)
+				)
+				(number "74"
+					(effects
+						(font
+							(size 0.75 0.75)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 15.2400 -81.2800 180)
+				(length 2.54)
+				(name "GND_75"
+					(effects
+						(font
+							(size 0.8 0.8)
+						)
+					)
+				)
+				(number "75"
+					(effects
+						(font
+							(size 0.75 0.75)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 15.2400 -83.8200 180)
+				(length 2.54)
+				(name "76"
+					(effects
+						(font
+							(size 0.8 0.8)
+						)
+					)
+				)
+				(number "76"
+					(effects
+						(font
+							(size 0.75 0.75)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 15.2400 -86.3600 180)
+				(length 2.54)
+				(name "77"
+					(effects
+						(font
+							(size 0.8 0.8)
+						)
+					)
+				)
+				(number "77"
+					(effects
+						(font
+							(size 0.75 0.75)
+						)
+					)
+				)
+			)
+		)
+	)
+	(symbol "Blade_C1"
+		(pin_names
+			(offset 0.45)
+		)
+		(in_bom yes)
+		(on_board yes)
+		(property "Reference" "C"
+			(at 0.0000 2.0000 0)
+			(effects
+				(font
+					(size 1.0 1.0)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "10uF"
+			(at 0.0000 4.0000 0)
+			(effects
+				(font
+					(size 1.0 1.0)
+				)
+				(justify left)
+			)
+		)
+		(symbol "Blade_C1_0_1"
+			(rectangle
+				(start -12.7 0)
+				(end 12.7 -5.5400)
+				(stroke
+					(width 0.2)
+					(type default)
+				)
+				(fill
+					(type background)
+				)
+			)
+		)
+		(symbol "Blade_C1_1_1"
+			(pin passive line
+				(at -15.2400 -2.5400 0)
+				(length 2.54)
+				(name "1"
+					(effects
+						(font
+							(size 0.8 0.8)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 0.75 0.75)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 15.2400 -2.5400 180)
+				(length 2.54)
+				(name "2"
+					(effects
+						(font
+							(size 0.8 0.8)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 0.75 0.75)
+						)
+					)
+				)
+			)
+		)
+	)
+	(symbol "Blade_C2"
+		(pin_names
+			(offset 0.45)
+		)
+		(in_bom yes)
+		(on_board yes)
+		(property "Reference" "C"
+			(at 0.0000 2.0000 0)
+			(effects
+				(font
+					(size 1.0 1.0)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "100nF"
+			(at 0.0000 4.0000 0)
+			(effects
+				(font
+					(size 1.0 1.0)
+				)
+				(justify left)
+			)
+		)
+		(symbol "Blade_C2_0_1"
+			(rectangle
+				(start -12.7 0)
+				(end 12.7 -5.5400)
+				(stroke
+					(width 0.2)
+					(type default)
+				)
+				(fill
+					(type background)
+				)
+			)
+		)
+		(symbol "Blade_C2_1_1"
+			(pin passive line
+				(at -15.2400 -2.5400 0)
+				(length 2.54)
+				(name "1"
+					(effects
+						(font
+							(size 0.8 0.8)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 0.75 0.75)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 15.2400 -2.5400 180)
+				(length 2.54)
+				(name "2"
+					(effects
+						(font
+							(size 0.8 0.8)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 0.75 0.75)
+						)
+					)
+				)
+			)
+		)
+	)
+	(symbol "Blade_R1"
+		(pin_names
+			(offset 0.45)
+		)
+		(in_bom yes)
+		(on_board yes)
+		(property "Reference" "R"
+			(at 0.0000 2.0000 0)
+			(effects
+				(font
+					(size 1.0 1.0)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "10k"
+			(at 0.0000 4.0000 0)
+			(effects
+				(font
+					(size 1.0 1.0)
+				)
+				(justify left)
+			)
+		)
+		(symbol "Blade_R1_0_1"
+			(rectangle
+				(start -12.7 0)
+				(end 12.7 -5.5400)
+				(stroke
+					(width 0.2)
+					(type default)
+				)
+				(fill
+					(type background)
+				)
+			)
+		)
+		(symbol "Blade_R1_1_1"
+			(pin passive line
+				(at -15.2400 -2.5400 0)
+				(length 2.54)
+				(name "1"
+					(effects
+						(font
+							(size 0.8 0.8)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 0.75 0.75)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 15.2400 -2.5400 180)
+				(length 2.54)
+				(name "2"
+					(effects
+						(font
+							(size 0.8 0.8)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 0.75 0.75)
+						)
+					)
+				)
+			)
+		)
+	)
+	(symbol "Blade_H1"
+		(pin_names
+			(offset 0.45)
+		)
+		(in_bom yes)
+		(on_board yes)
+		(property "Reference" "H"
+			(at 0.0000 2.0000 0)
+			(effects
+				(font
+					(size 1.0 1.0)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "2280 mounting axis"
+			(at 0.0000 4.0000 0)
+			(effects
+				(font
+					(size 1.0 1.0)
+				)
+				(justify left)
+			)
+		)
+		(symbol "Blade_H1_0_1"
+			(rectangle
+				(start -12.7 0)
+				(end 12.7 -5.5400)
+				(stroke
+					(width 0.2)
+					(type default)
+				)
+				(fill
+					(type background)
+				)
+			)
+		)
+		(symbol "Blade_H1_1_1"
+			(pin passive line
+				(at -15.2400 -2.5400 0)
+				(length 2.54)
+				(name "1"
+					(effects
+						(font
+							(size 0.8 0.8)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 0.75 0.75)
+						)
+					)
+				)
+			)
+		)
+	)
+)
